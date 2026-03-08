@@ -87,10 +87,6 @@ Bangladesh_Dataset_Organized/
 - **Anatomical Findings:** 100% complete for all 9 regions
 
 
-## License
-
-This dataset is provided for research purposes. Please contact the Principal Investigator for usage permissions.
-
 ---
 
 **Last Updated:** March 9, 2026

@@ -1,0 +1,817 @@
+Global_Patient_ID,Institution,Dataset_Batch,Patient_ID,MRN,Patient_Name,Age,Gender,Visit_Date,Procedure,Indication,Referrer,Instrument,Nasopharynx_Binary,Nasopharynx_Text,Base_of_Tongue_Binary,Base_of_Tongue_Text,Vallecula_Binary,Vallecula_Text,Epiglottis_Binary,Epiglottis_Text,AEF_Binary,AEF_Text,Vocal_Cord_Binary,Vocal_Cord_Text,Pyriform_Fossa_Binary,Pyriform_Fossa_Text,Subglottis_Binary,Subglottis_Text,Air_Way_Binary,Air_Way_Text
+BGD_0001,NICRH,NICRH_Batch_1,1701,001,,,,,FOL,CA LARYNX,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0002,NICRH,NICRH_Batch_1,1753,231100214,,,,,FOL,MNN,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0003,NICRH,NICRH_Batch_1,1839,WARD,,,,,FOL,CA VOCAL CORD,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0004,NICRH,NICRH_Batch_1,1843,001,,,,,FOL,CA larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0005,NICRH,NICRH_Batch_1,1851,indoor pt,,,,,FOL,CA larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0006,NICRH,NICRH_Batch_1,1852,23121545,,,,,FOL,CA larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0007,NICRH,NICRH_Batch_1,1879,2312123,,,,,FOL,CA Vocal cord,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0008,NICRH,NICRH_Batch_1,1880,241151,,,,,FOL,CA larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0009,NICRH,NICRH_Batch_1,2039,24/1452,,,,,FOL,CA VOCAL CORD,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0010,NICRH,NICRH_Batch_1,2075,24/69,,,,,FOL,CA larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0011,NICRH,NICRH_Batch_1,2076,001,,,,,FOL,Trachal Stenosis,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0012,NICRH,NICRH_Batch_1,2077,24040116,,,,,FOL,Ca BOT,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0013,NICRH,NICRH_Batch_1,2079,001,,,,,FOL,MNN,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0014,NICRH,NICRH_Batch_1,2164,001,,,,,FOL,CA pyriform fossa,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0015,NICRH,NICRH_Batch_1,2165,001,,,,,FOL,ca epiglottis,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0016,NICRH,NICRH_Batch_1,2221,001,,,,,FOL,voice change,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0017,NICRH,NICRH_Batch_1,2240,001,,,,,FOL,ca epiglottis[left],Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0018,NICRH,NICRH_Batch_1,2242,001,,,,,FOL,Ca Thyroid,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0019,NICRH,NICRH_Batch_1,2294,2407001134,,,,,FOL,CA BOT,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0020,NICRH,NICRH_Batch_1,2436,2409003221,,,,,FOL,Ca Larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0021,NICRH,NICRH_Batch_1,2438,2409003356,,,,,FOL,CA Vocal cord,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0022,NICRH,NICRH_Batch_1,2440,2409003457,,,,,FOL,MNN,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0023,NICRH,NICRH_Batch_1,2449,001,,,,,FOL,Cervical LN,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0024,NICRH,NICRH_Batch_1,2489,2410000300,,,,,FOL,CA larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0025,NICRH,NICRH_Batch_1,2491,2410000252,,,,,FOL,Ca Larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0026,NICRH,NICRH_Batch_1,2492,2410000250,,,,,FOL,Vocal cord growth,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0027,NICRH,NICRH_Batch_1,2493,2410000162,,,,,FOL,Vocal cord growth,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0028,NICRH,NICRH_Batch_1,2500,001,,,,,FOL,Ca Larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0029,NICRH,NICRH_Batch_1,2501,2410001314,,,,,FOL,cervical lymphnod,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0030,NICRH,NICRH_Batch_1,2503,001,,,,,FOL,Ca Larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0031,NICRH,NICRH_Batch_1,2505,001,,,,,FOL,CA pyriform fossa,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0032,NICRH,NICRH_Batch_1,2506,2410001267,,,,,FOL,CA Nasopharynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0033,NICRH,NICRH_Batch_1,2509,001,,,,,FOL,voice change,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0034,NICRH,NICRH_Batch_1,2514,24001086,,,,,FOL,Vocal cord growth,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0035,NICRH,NICRH_Batch_1,2518,24149120,,,,,FOL,CA larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0036,NICRH,NICRH_Batch_1,2519,001,,,,,FOL,Vocal cord growth,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0037,NICRH,NICRH_Batch_1,2594,001,,,,,FOL,Voice Change,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0038,NICRH,NICRH_Batch_1,2603,001,,,,,FOL,ca larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0039,NICRH,NICRH_Batch_1,2605,001,,,,,FOL,ca left pyriform fossa,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0040,NICRH,NICRH_Batch_1,2607,001,,,,,FOL,,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0041,NICRH,NICRH_Batch_1,2608,001,,,,,FOL,MNN,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0042,NICRH,NICRH_Batch_1,2618,001,,,,,FOL,Ca. Neck,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0043,NICRH,NICRH_Batch_1,2620,2411001818,,,,,FOL,Ca. V. Cord,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0044,NICRH,NICRH_Batch_1,2622,2411001831,,,,,FOL,Ca. Larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0045,NICRH,NICRH_Batch_1,2659,2411002209,,,,,FOL,Ca pyriform fossa,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0046,NICRH,NICRH_Batch_1,2663,001,,,,,FOL,Neck node,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0047,NICRH,NICRH_Batch_1,2683,2411005339,,,,,FOL,Submandebar swelling,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0048,NICRH,NICRH_Batch_1,2693,2412000073,,,,,FOL,Neck swelling,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0049,NICRH,NICRH_Batch_1,2697,001,,,,,FOL,Ca larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0050,NICRH,NICRH_Batch_1,2699,001,,,,,FOL,Ca larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0051,NICRH,NICRH_Batch_1,2931,001,,,,,FOL,Neck node,,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0052,NICRH,NICRH_Batch_1,2932,001,,,,,FOL,Cervical Lymph node,,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0053,NICRH,NICRH_Batch_1,2933,2502002360,,,,,FOL,Ca. Rt. P. Fossa,,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0054,NICRH,NICRH_Batch_1,2934,2502002379,,,,,FOL,supraglottic growth,,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0055,NICRH,NICRH_Batch_1,2935,2502002344,,,,,FOL,Neck node,,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0056,NICRH,NICRH_Batch_1,2936,001,,,,,FOL,CUP,,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0057,NICRH,NICRH_Batch_1,2938,001,,,,,FOL,,,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0058,NICRH,NICRH_Batch_1,2939,2500202918,,,,,FOL,Subglottic growth,,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0059,NICRH,NICRH_Batch_1,2940,001,,,,,FOL,Neck swelling,,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0060,NICRH,NICRH_Batch_1,2941,2500203021,,,,,FOL,Neck swelling,,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0061,NICRH,NICRH_Batch_1,2942,2502003024,,,,,FOL,Respiratory distress,,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0062,NICRH,NICRH_Batch_1,2943,252002950,,,,,FOL,MMN,,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0063,NICRH,NICRH_Batch_1,2944,free,,,,,FOL,"Voice Change, Pain",,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0064,NICRH,NICRH_Batch_1,2945,2502003041,,,,,FOL,Ca right pyriform fossa,,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0065,NICRH,NICRH_Batch_1,2946,001,,,,,FOL,Ca epiglottis,,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0066,NICRH,NICRH_Batch_1,2947,001,,,,,FOL,Vocal cord growth,,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0067,NICRH,NICRH_Batch_1,2960,2502004864,,,,,FOL,Ca. Larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0068,NICRH,NICRH_Batch_1,2961,2502004875,,,,,FOL,Ca larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0069,NICRH,NICRH_Batch_1,2962,2502004914,,,,,FOL,Ca Supraglotis,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0070,NICRH,NICRH_Batch_1,2964,25200481,,,,,FOL,Neck lymph node,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0071,NICRH,NICRH_Batch_1,2965,2502004855,,,,,FOL,Ca larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0072,NICRH,NICRH_Batch_1,2966,250205082,,,,,FOL,M.N.N [Left],NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0073,NICRH,NICRH_Batch_1,2969,252005875,,,,,FOL,Neck swelling,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0074,NICRH,NICRH_Batch_1,2972,2502002390,,,,,FOL,left lung lesion,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0075,NICRH,NICRH_Batch_1,2981,25206062,,,,,FOL,Ca larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0076,NICRH,NICRH_Batch_1,2982,001,,,,,FOL,Ca Supraglottic,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0077,NICRH,NICRH_Batch_1,2991,2502006672,,,,,FOL,Ca thyroid,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0078,NICRH,NICRH_Batch_1,2992,2502007171,,,,,FOL,Supraglottic growth,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0079,NICRH,NICRH_Batch_1,2993,250207175,,,,,FOL,Ca. Rt pyriform fossa,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0080,NICRH,NICRH_Batch_1,2994,2502007187,,,,,FOL,voice change,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0081,NICRH,NICRH_Batch_1,2995,2502007198,,,,,FOL,Ca left pyriform fossa,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0082,NICRH,NICRH_Batch_1,2996,25207241,,,,,FOL,Ca. Larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0083,NICRH,NICRH_Batch_1,2998,250207327,,,,,FOL,Ca. BOT,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0084,NICRH,NICRH_Batch_1,2999,001,,,,,FOL,Neck node,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0085,NICRH,NICRH_Batch_1,3000,001,,,,,FOL,Cervical lymph node,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0086,NICRH,NICRH_Batch_1,3001,001,,,,,FOL,Right supraglottic growth,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0087,NICRH,NICRH_Batch_1,3002,0250100921,,,,,FOL,Pharyngeal growth,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0088,NICRH,NICRH_Batch_1,3004,2503000495,,,,,FOL,CA TONGUE,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0089,NICRH,NICRH_Batch_1,3005,2503000404,,,,,FOL,Ca larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0090,NICRH,NICRH_Batch_1,3006,2503000398,,,,,FOL,MNN,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0091,NICRH,NICRH_Batch_1,3007,2503000397,,,,,FOL,Ca. Larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0092,NICRH,NICRH_Batch_1,3012,2503000342,,,,,FOL,Papillary carcinoma,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0093,NICRH,NICRH_Batch_1,3031,2053002188,,,,,FOL,,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0094,NICRH,NICRH_Batch_1,3032,2503002155,,,,,FOL,Ca rt. pyriform fossa,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0095,NICRH,NICRH_Batch_1,3041,001,,,,,FOL,,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0096,NICRH,NICRH_Batch_1,3045,001,,,,,FOL,Ca oropharynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0097,NICRH,NICRH_Batch_1,3048,001,,,,,FOL,Ca larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0098,NICRH,NICRH_Batch_1,3050,2503003966,,,,,FOL,Ca. Tongue,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0099,NICRH,NICRH_Batch_1,3052,2503004015,,,,,FOL,Ca larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0100,NICRH,NICRH_Batch_1,3053,250201221,,,,,FOL,MMN,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0101,NICRH,NICRH_Batch_2,1686,ward,,,,,FOL,CA Base of Tongue,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0102,NICRH,NICRH_Batch_2,1687,2717720,,,,,FOL,CA Base of Tongue,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0103,NICRH,NICRH_Batch_2,1691,23/26337,,,,,FOL,Change of voice,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0104,NICRH,NICRH_Batch_2,1692,2717726,,,,,FOL,CA LARYNX,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0105,NICRH,NICRH_Batch_2,1693,2717722,,,,,FOL,Ca Thyroid,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0106,NICRH,NICRH_Batch_2,1694,2717727,,,,,FOL,CA Base of Tongue,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0107,NICRH,NICRH_Batch_2,1695,2717710,,,,,FOL,CA VOCAL CORD,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0108,NICRH,NICRH_Batch_2,1696,2717728,,,,,FOL,CA VOCAL CORD,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0109,NICRH,NICRH_Batch_2,1697,2717730,,,,,FOL,Metastatic Neck Node,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0110,NICRH,NICRH_Batch_2,1698,2717724,,,,,FOL,Ca Thyroid,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0111,NICRH,NICRH_Batch_2,1699,2717723,,,,,FOL,MNN,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0112,NICRH,NICRH_Batch_2,1700,001,,,,,FOL,Metastatic Neck Node,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0113,NICRH,NICRH_Batch_2,1709,2717739,,,,,FOL,CA LARYNX,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0114,NICRH,NICRH_Batch_2,1710,2717736,,,,,FOL,CA NPC,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0115,NICRH,NICRH_Batch_2,1711,2717740,,,,,FOL,MNN,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0116,NICRH,NICRH_Batch_2,1712,2717745,,,,,FOL,Carcinoma Pyriform Fossa,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0117,NICRH,NICRH_Batch_2,1717,2717739,,,,,FOL,MNN,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0118,NICRH,NICRH_Batch_2,1719,2717740,,,,,FOL,CA LARYNX,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0119,NICRH,NICRH_Batch_2,1720,2717741,,,,,FOL,MNN,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0120,NICRH,NICRH_Batch_2,1722,2717746,,,,,FOL,CA Base of Tongue,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0121,NICRH,NICRH_Batch_2,1724,2717759,,,,,FOL,CA LARYNX,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0122,NICRH,NICRH_Batch_2,1725,2717759,,,,,FOL,CA VOCAL CORD,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0123,NICRH,NICRH_Batch_2,1728,2717702,,,,,FOL,Voice change,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0124,NICRH,NICRH_Batch_2,1730,001,,,,,FOL,Carcinoma Pyriform Fossa,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0125,NICRH,NICRH_Batch_2,1731,2717742,,,,,FOL,neck swelling,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0126,NICRH,NICRH_Batch_2,1732,001,,,,,FOL,neck swelling,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0127,NICRH,NICRH_Batch_2,1743,2717744,,,,,FOL,MNN,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0128,NICRH,NICRH_Batch_2,1744,2717746,,,,,FOL,MNN,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0129,NICRH,NICRH_Batch_2,1745,2717745,,,,,FOL,CA Base of Tongue,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0130,NICRH,NICRH_Batch_2,1748,2717715,,,,,FOL,VOCAL CORD CA,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0131,NICRH,NICRH_Batch_2,1754,2717747,,,,,FOL,MNN,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0132,NICRH,NICRH_Batch_2,1755,23/844,,,,,FOL,CA VOCAL CORD,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0133,NICRH,NICRH_Batch_2,1773,23/5986,,,,,FOL,CA LARYNX,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0134,NICRH,NICRH_Batch_2,1775,23/69598,,,,,FOL,CA LARYNX,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0135,NICRH,NICRH_Batch_2,1776,23/5957,,,,,FOL,CA VOCAL CORD,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0136,NICRH,NICRH_Batch_2,1777,23/5968,,,,,FOL,Carcinoma Pyriform Fossa,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0137,NICRH,NICRH_Batch_2,1778,23/2480,,,,,FOL,CA Base of Tongue,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0138,NICRH,NICRH_Batch_2,1779,23/2490,,,,,FOL,CA VOCAL CORD,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0139,NICRH,NICRH_Batch_2,1780,23/5968,,,,,FOL,MNN,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0140,NICRH,NICRH_Batch_2,1781,INDOOR,,,,,FOL,Voice change,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0141,NICRH,NICRH_Batch_2,1784,23/10710,,,,,FOL,VOCAL CORD CA,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0142,NICRH,NICRH_Batch_2,1785,23/4452,,,,,FOL,Metastatic Neck Node,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0143,NICRH,NICRH_Batch_2,1786,23/4945,,,,,FOL,CA NPC,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0144,NICRH,NICRH_Batch_2,1790,23/4153,,,,,FOL,neck swelling,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0145,NICRH,NICRH_Batch_2,1791,23/2598,,,,,FOL,CA larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0146,NICRH,NICRH_Batch_2,1798,001,,,,,FOL,CA larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0147,NICRH,NICRH_Batch_2,1801,2311002646,,,,,FOL,neck swelling,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0148,NICRH,NICRH_Batch_2,1802,23112646,,,,,FOL,CA Base of Tongue,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0149,NICRH,NICRH_Batch_2,1803,ward,,,,,FOL,CUP WITH MNN,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0150,NICRH,NICRH_Batch_2,1807,23114477,,,,,FOL,CA Sino nasal mass,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0151,NICRH,NICRH_Batch_2,1817,2311005950,,,,,FOL,CA Base of Tongue,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0152,NICRH,NICRH_Batch_2,1818,001,,,,,FOL,Cervical lymph node,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0153,NICRH,NICRH_Batch_2,1821,001,,,,,FOL,Ca. Larynx.,NICRH,Pentax,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0154,NICRH,NICRH_Batch_2,1858,23122969,,,,,FOL,CA Vocal cord,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0155,NICRH,NICRH_Batch_2,1866,001,,,,,FOL,Neck node,Default,Pentax,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0156,NICRH,NICRH_Batch_2,1870,23124009,,,,,FOL,Voice change,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0157,NICRH,NICRH_Batch_2,1871,23123981,,,,,FOL,ca pharynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0158,NICRH,NICRH_Batch_2,1876,23/2986,,,,,FOL,CUP WITH MNN,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0159,NICRH,NICRH_Batch_2,1877,23/5967,,,,,FOL,CA larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0160,NICRH,NICRH_Batch_2,1878,23124579,,,,,FOL,Cervical lymph node,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0161,NICRH,NICRH_Batch_2,1894,24125146,,,,,FOL,CA Vocal cord,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0162,NICRH,NICRH_Batch_2,1895,001,,,,,FOL,CA NPC,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0163,NICRH,NICRH_Batch_2,1898,241777,,,,,FOL,CA larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0164,NICRH,NICRH_Batch_2,1906,24/3569,,,,,FOL,Carcinoma Pyriform Fossa,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0165,NICRH,NICRH_Batch_2,1907,24/3895,,,,,FOL,CA larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0166,NICRH,NICRH_Batch_2,1909,24/2159,,,,,FOL,CA Base of Tongue,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0167,NICRH,NICRH_Batch_2,1916,25010739,,,,,FOL,Ca. Larynx,,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0168,NICRH,NICRH_Batch_2,1919,24/3393,,,,,FOL,CA VOCAL CORD,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0169,NICRH,NICRH_Batch_2,1920,24/2986,,,,,FOL,CA larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0170,NICRH,NICRH_Batch_2,1921,24/3398,,,,,FOL,CA Nasopharynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0171,NICRH,NICRH_Batch_2,1922,24/3536,,,,,FOL,CA larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0172,NICRH,NICRH_Batch_2,1923,001,,,,,FOL,CA Nasopharynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0173,NICRH,NICRH_Batch_2,1929,24/3985,,,,,FOL,,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0174,NICRH,NICRH_Batch_2,1930,24/4235,,,,,FOL,CA larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0175,NICRH,NICRH_Batch_2,1931,24/1746,,,,,FOL,MNN,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0176,NICRH,NICRH_Batch_2,1938,001,,,,,FOL,neck swelling,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0177,NICRH,NICRH_Batch_2,1943,2402302,,,,,FOL,CA larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0178,NICRH,NICRH_Batch_2,1944,24020274,,,,,FOL,CA larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0179,NICRH,NICRH_Batch_2,1945,2402268,,,,,FOL,CA Vocal cord,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0180,NICRH,NICRH_Batch_2,1946,24200277,,,,,FOL,CA TONGUE,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0181,NICRH,NICRH_Batch_2,1947,001,,,,,FOL,CA left pyriform fossa,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0182,NICRH,NICRH_Batch_2,1948,2401005476,,,,,FOL,CA Base of Tongue,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0183,NICRH,NICRH_Batch_2,1949,24200678,,,,,FOL,MNN,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0184,NICRH,NICRH_Batch_2,1950,001,,,,,FOL,MNN,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0185,NICRH,NICRH_Batch_2,1952,240630,,,,,FOL,Ca pyriform fossa,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0186,NICRH,NICRH_Batch_2,1953,2414231,,,,,FOL,CA larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0187,NICRH,NICRH_Batch_2,1965,24201014,,,,,FOL,MNN,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0188,NICRH,NICRH_Batch_2,1966,240201727,,,,,FOL,MNN,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0189,NICRH,NICRH_Batch_2,1971,24022291,,,,,FOL,ca maxillary sinus,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0190,NICRH,NICRH_Batch_2,1976,001,,,,,FOL,CA NPC,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0191,NICRH,NICRH_Batch_2,1978,001,,,,,FOL,Ca tonsil,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0192,NICRH,NICRH_Batch_2,1991,246587,,,,,FOL,CA larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0193,NICRH,NICRH_Batch_2,1992,246565,,,,,FOL,Post ct rt ca nasopharyngeal,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0194,NICRH,NICRH_Batch_2,1994,243617,,,,,FOL,MNN,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0195,NICRH,NICRH_Batch_2,2008,24456,,,,,FOL,Hard lumph in Parotid with MNN,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0196,NICRH,NICRH_Batch_2,2009,24438,,,,,FOL,Ca BOT,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0197,NICRH,NICRH_Batch_2,2010,24494,,,,,FOL,Ca Larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0198,NICRH,NICRH_Batch_2,2011,24/58964,,,,,FOL,CA RT pyriform fossa,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0199,NICRH,NICRH_Batch_2,2012,24607,,,,,FOL,MNN (Rt),NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0200,NICRH,NICRH_Batch_2,2013,24613,,,,,FOL,Ca Larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0201,NICRH,NICRH_Batch_2,2014,24675,,,,,FOL,Ca Larynx with MNN,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0202,NICRH,NICRH_Batch_2,2015,24551,,,,,FOL,Ca Right Vocal Cord,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0203,NICRH,NICRH_Batch_2,2016,24090,,,,,FOL,?,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0204,NICRH,NICRH_Batch_2,2041,24/2390,,,,,FOL,CA larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0205,NICRH,NICRH_Batch_2,2042,24/2395,,,,,FOL,CA larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0206,NICRH,NICRH_Batch_2,2043,24/2658,,,,,FOL,CA larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0207,NICRH,NICRH_Batch_2,2044,001,,,,,FOL,Sore throat,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0208,NICRH,NICRH_Batch_2,2049,001,,,,,FOL,CA LARYNX,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0209,NICRH,NICRH_Batch_2,2050,24/1265,,,,,FOL,,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0210,NICRH,NICRH_Batch_2,2052,24/1952,,,,,FOL,Cervical lymph node,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0211,NICRH,NICRH_Batch_2,2067,24/1356,,,,,FOL,CA larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0212,NICRH,NICRH_Batch_2,2068,001,,,,,FOL,ca Tonsil,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0213,NICRH,NICRH_Batch_2,2070,24/1653,,,,,FOL,CA VOCAL CORD,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0214,NICRH,NICRH_Batch_2,2085,24/974,,,,,FOL,CA larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0215,NICRH,NICRH_Batch_2,2089,24/1236,,,,,FOL,CA larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0216,NICRH,NICRH_Batch_2,2090,001,,,,,FOL,CA larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0217,NICRH,NICRH_Batch_2,2091,001,,,,,FOL,CA larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0218,NICRH,NICRH_Batch_2,2099,24/1475,,,,,FOL,Cervical lymph node,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0219,NICRH,NICRH_Batch_2,2100,24/1326,,,,,FOL,CA Base of Tongue,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0220,NICRH,NICRH_Batch_2,2101,24/1223,,,,,FOL,ca post cricoid region,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0221,NICRH,NICRH_Batch_2,2102,24/1640,,,,,FOL,CA larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0222,NICRH,NICRH_Batch_2,2103,24/1685,,,,,FOL,CA Base of Tongue,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0223,NICRH,NICRH_Batch_2,2105,24/1429,,,,,FOL,CA pharynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0224,NICRH,NICRH_Batch_2,2106,24/4409,,,,,FOL,CA larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0225,NICRH,NICRH_Batch_2,2107,24/1425,,,,,FOL,CA larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0226,NICRH,NICRH_Batch_2,2108,24/4406,,,,,FOL,ca post cricoid,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0227,NICRH,NICRH_Batch_2,2118,24403754,,,,,FOL,CA pyriform fossa,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0228,NICRH,NICRH_Batch_2,2119,240403707,,,,,FOL,CA larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0229,NICRH,NICRH_Batch_2,2120,001,,,,,FOL,CA larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0230,NICRH,NICRH_Batch_2,2121,001,,,,,FOL,CA larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0231,NICRH,NICRH_Batch_2,2124,001,,,,,FOL,ca rt vocal cord,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0232,NICRH,NICRH_Batch_2,2125,2404003747,,,,,FOL,CA Base of Tongue,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0233,NICRH,NICRH_Batch_2,2127,2404003849,,,,,FOL,MNN,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0234,NICRH,NICRH_Batch_2,2129,24024003878,,,,,FOL,ca supraglottic,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0235,NICRH,NICRH_Batch_2,2130,001,,,,,FOL,CA RT TONSIL,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0236,NICRH,NICRH_Batch_2,2140,240,,,,,FOL,MNN,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0237,NICRH,NICRH_Batch_2,2142,001,,,,,FOL,Ca BOT,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0238,NICRH,NICRH_Batch_2,2143,001,,,,,FOL,MNN,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0239,NICRH,NICRH_Batch_2,2145,24/1368,,,,,FOL,MNN,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0240,NICRH,NICRH_Batch_2,2146,24/1358,,,,,FOL,CA larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0241,NICRH,NICRH_Batch_2,2150,24/1285,,,,,FOL,CA larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0242,NICRH,NICRH_Batch_2,2151,24/3533,,,,,FOL,Ca vocal cord,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0243,NICRH,NICRH_Batch_2,2177,24502001,,,,,FOL,CA larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0244,NICRH,NICRH_Batch_2,2178,240500201,,,,,FOL,CA larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0245,NICRH,NICRH_Batch_2,2179,001,,,,,FOL,MNN,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0246,NICRH,NICRH_Batch_2,2180,001,,,,,FOL,MNN,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0247,NICRH,NICRH_Batch_2,2181,245002074,,,,,FOL,MNN,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0248,NICRH,NICRH_Batch_2,2182,24501471,,,,,FOL,MNN,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0249,NICRH,NICRH_Batch_2,2185,001,,,,,FOL,CA pharynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0250,NICRH,NICRH_Batch_2,2186,free,,,,,FOL,CA larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0251,NICRH,NICRH_Batch_2,2189,001,,,,,FOL,CA larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0252,NICRH,NICRH_Batch_2,2192,245003172,,,,,FOL,CA larynx (Post CT),NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0253,NICRH,NICRH_Batch_2,2193,001,,,,,FOL,ca left pyriform fossa,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0254,NICRH,NICRH_Batch_2,2196,001,,,,,FOL,\epistaxis,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0255,NICRH,NICRH_Batch_2,2197,24050032700,,,,,FOL,CA larynx (Post CT RT),NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0256,NICRH,NICRH_Batch_2,2202,2405003436,,,,,FOL,Ca Larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0257,NICRH,NICRH_Batch_2,2203,2405004288,,,,,FOL,CA larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0258,NICRH,NICRH_Batch_2,2205,001,,,,,FOL,CA Vocal cord,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0259,NICRH,NICRH_Batch_2,2207,001,,,,,FOL,ca supraglottic,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0260,NICRH,NICRH_Batch_2,2210,001,,,,,FOL,CA pyriform fossa,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0261,NICRH,NICRH_Batch_2,2211,001,,,,,FOL,CA larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0262,NICRH,NICRH_Batch_2,2213,2405003224,,,,,FOL,MNN,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0263,NICRH,NICRH_Batch_2,2214,2405003221,,,,,FOL,NN[Rt],NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0264,NICRH,NICRH_Batch_2,2215,2401003535,,,,,FOL,CA Vocal cord,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0265,NICRH,NICRH_Batch_2,2216,24600172,,,,,FOL,CA VOCAL CORD,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0266,NICRH,NICRH_Batch_2,2217,24600173,,,,,FOL,ca Tonsil,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0267,NICRH,NICRH_Batch_2,2218,001,,,,,FOL,CA pyriform fossa,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0268,NICRH,NICRH_Batch_2,2219,001,,,,,FOL,MNN,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0269,NICRH,NICRH_Batch_2,2220,24600201,,,,,FOL,CA NPC,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0270,NICRH,NICRH_Batch_2,2224,2406000923,,,,,FOL,Sore throat,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0271,NICRH,NICRH_Batch_2,2258,2402003525,,,,,FOL,CA larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0272,NICRH,NICRH_Batch_2,2263,2406003951,,,,,FOL,MNN,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0273,NICRH,NICRH_Batch_2,2265,001,,,,,FOL,CA BOT,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0274,NICRH,NICRH_Batch_2,2267,246004129,,,,,FOL,MNN,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0275,NICRH,NICRH_Batch_2,2270,246004311,,,,,FOL,MNN,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0276,NICRH,NICRH_Batch_2,2271,001,,,,,FOL,MNN,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0277,NICRH,NICRH_Batch_2,2301,2407002372,,,,,FOL,CA BOT,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0278,NICRH,NICRH_Batch_2,2302,2407002275,,,,,FOL,Pharyngitis,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0279,NICRH,NICRH_Batch_2,2303,2407002340,,,,,FOL,CA larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0280,NICRH,NICRH_Batch_2,2304,2407002395,,,,,FOL,CA BOT,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0281,NICRH,NICRH_Batch_2,2305,2407002398,,,,,FOL,ca soft palate,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0282,NICRH,NICRH_Batch_2,2306,"SSN, NICRH",,,,,FOL,voice change,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0283,NICRH,NICRH_Batch_2,2307,2407002513,,,,,FOL,Voice change,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0284,NICRH,NICRH_Batch_2,2309,001,,,,,FOL,CA. HYPOPLARYNX,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0285,NICRH,NICRH_Batch_2,2310,001,,,,,FOL,MNN,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0286,NICRH,NICRH_Batch_2,2312,2407003451,,,,,FOL,NPC,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0287,NICRH,NICRH_Batch_2,2315,2407001645,,,,,FOL,supraglottic,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0288,NICRH,NICRH_Batch_2,2316,001,,,,,FOL,CA Thyroid,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0289,NICRH,NICRH_Batch_2,2322,2408000349,,,,,FOL,Ca Larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0290,NICRH,NICRH_Batch_2,2323,2407007696,,,,,FOL,Ca Rt. Parotid Gland,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0291,NICRH,NICRH_Batch_2,2345,2408002119,,,,,FOL,Ca Lymp node,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0292,NICRH,NICRH_Batch_2,2346,001,,,,,FOL,Ca Pharynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0293,NICRH,NICRH_Batch_2,2347,2408002181,,,,,FOL,Ca supraglottis,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0294,NICRH,NICRH_Batch_2,2350,2408002433,,,,,FOL,Ca cervical lymph node,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0295,NICRH,NICRH_Batch_2,2351,2408003238,,,,,FOL,Ca lymph node,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0296,NICRH,NICRH_Batch_2,2352,2408002897,,,,,FOL,Rt. Sided neck swelling,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0297,NICRH,NICRH_Batch_2,2361,2408002975,,,,,FOL,Ca Larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0298,NICRH,NICRH_Batch_2,2362,2408002978,,,,,FOL,Ca pyriform fossa,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0299,NICRH,NICRH_Batch_2,2363,2408001831,,,,,FOL,Ca Larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0300,NICRH,NICRH_Batch_2,2364,2408003158,,,,,FOL,Ca Neck,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0301,NICRH,NICRH_Batch_2,2366,2408001672,,,,,FOL,Ca. Rt. P. Fossa,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0302,NICRH,NICRH_Batch_2,2379,2408004836,,,,,FOL,Ca Breast (Lt),Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0303,NICRH,NICRH_Batch_2,2380,2408004553,,,,,FOL,CA BOT,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0304,NICRH,NICRH_Batch_2,2385,2408006733,,,,,FOL,CA TONGUE,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0305,NICRH,NICRH_Batch_2,2388,001,,,,,FOL,MNN (Rt),Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0306,NICRH,NICRH_Batch_2,2401,2409000365,,,,,FOL,CA Rt. Vocal cord,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0307,NICRH,NICRH_Batch_2,2402,2409000363,,,,,FOL,Ca Parotid Gland,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0308,NICRH,NICRH_Batch_2,2403,2409000396,,,,,FOL,CA BOT,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0309,NICRH,NICRH_Batch_2,2404,2409000376,,,,,FOL,CA Vocal cord,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0310,NICRH,NICRH_Batch_2,2405,2409000770,,,,,FOL,Ca Rt pyriform fossa,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0311,NICRH,NICRH_Batch_2,2407,2409000780,,,,,FOL,Ca left vocal cord,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0312,NICRH,NICRH_Batch_2,2408,2409000783,,,,,FOL,MNN,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0313,NICRH,NICRH_Batch_2,2409,2409000858,,,,,FOL,Ca Epiglottis,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0314,NICRH,NICRH_Batch_2,2410,2409000866,,,,,FOL,Ca lymph node,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0315,NICRH,NICRH_Batch_2,2411,2409000369,,,,,FOL,Pharyngeal mass,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0316,NICRH,NICRH_Batch_2,2413,240900922,,,,,FOL,CA larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0317,NICRH,NICRH_Batch_2,2434,2409003232,,,,,FOL,cervical lymph node,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0318,NICRH,NICRH_Batch_2,2436,2409003221,,,,,FOL,Ca Larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0319,NICRH,NICRH_Batch_2,2438,2409003356,,,,,FOL,CA Vocal cord,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0320,NICRH,NICRH_Batch_2,2439,24090003112,,,,,FOL,MNN,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0321,NICRH,NICRH_Batch_2,2440,2409003457,,,,,FOL,MNN,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0322,NICRH,NICRH_Batch_2,2441,2409005040,,,,,FOL,CA oropharynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0323,NICRH,NICRH_Batch_2,2442,2401001592,,,,,FOL,Ca Larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0324,NICRH,NICRH_Batch_2,2443,001,,,,,FOL,MMN,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0325,NICRH,NICRH_Batch_2,2444,2409003719,,,,,FOL,CA left vocal cord,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0326,NICRH,NICRH_Batch_2,2445,001,,,,,FOL,CA BOT,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0327,NICRH,NICRH_Batch_2,2446,001,,,,,FOL,Rt pyriform fossa,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0328,NICRH,NICRH_Batch_2,2447,240900131,,,,,FOL,CA larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0329,NICRH,NICRH_Batch_2,2453,2409003233,,,,,FOL,cervical lymphnod,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0330,NICRH,NICRH_Batch_2,2454,321133732,,,,,FOL,Ca Rt tonsil with MNN,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0331,NICRH,NICRH_Batch_2,2455,001,,,,,FOL,MNN,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0332,NICRH,NICRH_Batch_2,2456,24002303,,,,,FOL,CA left Vocal cord,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0333,NICRH,NICRH_Batch_2,2457,2402003504,,,,,FOL,CA BOT,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0334,NICRH,NICRH_Batch_2,2458,001,,,,,FOL,voice change,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0335,NICRH,NICRH_Batch_2,2459,24009071,,,,,FOL,CA larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0336,NICRH,NICRH_Batch_2,2460,001,,,,,FOL,CA left Vocal cord,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0337,NICRH,NICRH_Batch_2,2461,free,,,,,FOL,voice change,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0338,NICRH,NICRH_Batch_2,2462,24009004600,,,,,FOL,Rt supraglottic growth,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0339,NICRH,NICRH_Batch_2,2473,001,,,,,FOL,CA BOT,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0340,NICRH,NICRH_Batch_2,2475,001,,,,,FOL,CA larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0341,NICRH,NICRH_Batch_2,2478,249006151,,,,,FOL,Vocal cord growth,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0342,NICRH,NICRH_Batch_2,2479,240906177,,,,,FOL,CA larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0343,NICRH,NICRH_Batch_2,2480,240906185,,,,,FOL,neck sweeling,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0344,NICRH,NICRH_Batch_2,2481,001,,,,,FOL,Ca Larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0345,NICRH,NICRH_Batch_2,2482,2409006463,,,,,FOL,Ca cervical lymph node,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0346,NICRH,NICRH_Batch_2,2484,240900618,,,,,FOL,MNN,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0347,NICRH,NICRH_Batch_2,2485,001,,,,,FOL,Neck Swelling,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0348,NICRH,NICRH_Batch_2,2488,001,,,,,FOL,Ca Neck,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0349,NICRH,NICRH_Batch_2,2489,2410000300,,,,,FOL,CA larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0350,NICRH,NICRH_Batch_2,2490,2410000212,,,,,FOL,Ca Breast,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0351,NICRH,NICRH_Batch_2,2491,2410000252,,,,,FOL,Ca Larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0352,NICRH,NICRH_Batch_2,2492,2410000250,,,,,FOL,Vocal cord growth,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0353,NICRH,NICRH_Batch_2,2493,2410000162,,,,,FOL,Vocal cord growth,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0354,NICRH,NICRH_Batch_2,2495,2400512,,,,,FOL,NPC,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0355,NICRH,NICRH_Batch_2,2517,001,,,,,FOL,MNN,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0356,NICRH,NICRH_Batch_2,2518,24149120,,,,,FOL,CA larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0357,NICRH,NICRH_Batch_2,2519,001,,,,,FOL,Vocal cord growth,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0358,NICRH,NICRH_Batch_2,2522,001,,,,,FOL,CA larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0359,NICRH,NICRH_Batch_2,2524,2410002674,,,,,FOL,CA Epiglottis,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0360,NICRH,NICRH_Batch_2,2527,001,,,,,FOL,CA larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0361,NICRH,NICRH_Batch_2,2529,2410023,,,,,FOL,CA Tonsil,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0362,NICRH,NICRH_Batch_2,2530,2410002705,,,,,FOL,MNN,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0363,NICRH,NICRH_Batch_2,2531,2410002708,,,,,FOL,Rt pyriform fossa,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0364,NICRH,NICRH_Batch_2,2538,001,,,,,FOL,MNN,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0365,NICRH,NICRH_Batch_2,2539,001,,,,,FOL,Ca rt. submandibular gland,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0366,NICRH,NICRH_Batch_2,2540,001,,,,,FOL,Ca Larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0367,NICRH,NICRH_Batch_2,2542,001,,,,,FOL,Neck node swelling,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0368,NICRH,NICRH_Batch_2,2543,001,,,,,FOL,CA pharynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0369,NICRH,NICRH_Batch_2,2544,001,,,,,FOL,CA Thyroid,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0370,NICRH,NICRH_Batch_2,2545,001,,,,,FOL,Ca lt vallecula,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0371,NICRH,NICRH_Batch_2,2546,001,,,,,FOL,Laryngeal Growth,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0372,NICRH,NICRH_Batch_2,2561,240601313,,,,,FOL,change of voice,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0373,NICRH,NICRH_Batch_2,2564,001,,,,,FOL,ca glottic,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0374,NICRH,NICRH_Batch_2,2566,240010944,,,,,FOL,Vocal cord growth,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0375,NICRH,NICRH_Batch_2,2567,241004869,,,,,FOL,voice change,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0376,NICRH,NICRH_Batch_2,2568,241004388,,,,,FOL,ca left tonsil,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0377,NICRH,NICRH_Batch_2,2569,241004878,,,,,FOL,CA larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0378,NICRH,NICRH_Batch_2,2570,241004906,,,,,FOL,CA BOT,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0379,NICRH,NICRH_Batch_2,2576,001,,,,,FOL,Ca cervical lymph node,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0380,NICRH,NICRH_Batch_2,2580,24001126,,,,,FOL,MNN,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0381,NICRH,NICRH_Batch_2,2581,241005651,,,,,FOL,CA Rt. Vocal cord,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0382,NICRH,NICRH_Batch_2,2587,2410005623,,,,,FOL,MNN,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0383,NICRH,NICRH_Batch_2,2589,001,,,,,FOL,CA BOT,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0384,NICRH,NICRH_Batch_2,2590,001,,,,,FOL,neck swelling,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0385,NICRH,NICRH_Batch_2,2591,001,,,,,FOL,ca nasopharynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0386,NICRH,NICRH_Batch_2,2592,001,,,,,FOL,Ca. Tongue,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0387,NICRH,NICRH_Batch_2,2593,001,,,,,FOL,MNN,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0388,NICRH,NICRH_Batch_2,2630,001,,,,,FOL,CA VOCAL CORD,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0389,NICRH,NICRH_Batch_2,2631,001,,,,,FOL,CA TONGUE,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0390,NICRH,NICRH_Batch_2,2632,001,,,,,FOL,Change of voice,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0391,NICRH,NICRH_Batch_2,2634,001,,,,,FOL,Ca. Larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0392,NICRH,NICRH_Batch_2,2635,001,,,,,FOL,Ca vocal cord,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0393,NICRH,NICRH_Batch_2,2637,001,,,,,FOL,MNN,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0394,NICRH,NICRH_Batch_2,2638,001,,,,,FOL,Voice change,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0395,NICRH,NICRH_Batch_2,2640,001,,,,,FOL,MNN,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0396,NICRH,NICRH_Batch_2,2641,001,,,,,FOL,Ca. Neck,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0397,NICRH,NICRH_Batch_2,2642,001,,,,,FOL,Ca. P. Fossa,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0398,NICRH,NICRH_Batch_2,2643,001,,,,,FOL,Voice change,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0399,NICRH,NICRH_Batch_2,2644,001,,,,,FOL,Rt submandibular lymph node,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0400,NICRH,NICRH_Batch_2,2645,001,,,,,FOL,Ca BOT,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0401,NICRH,NICRH_Batch_2,2646,001,,,,,FOL,,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0402,NICRH,NICRH_Batch_2,2647,001,,,,,FOL,,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0403,NICRH,NICRH_Batch_2,2648,001,,,,,FOL,MNN,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0404,NICRH,NICRH_Batch_2,2649,001,,,,,FOL,,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0405,NICRH,NICRH_Batch_2,2650,001,,,,,FOL,,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0406,NICRH,NICRH_Batch_2,2651,001,,,,,FOL,Ca larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0407,NICRH,NICRH_Batch_2,2652,001,,,,,FOL,Right vocal cord polyp,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0408,NICRH,NICRH_Batch_2,2653,001,,,,,FOL,Voice change,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0409,NICRH,NICRH_Batch_2,2658,2411002238,,,,,FOL,MNN,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0410,NICRH,NICRH_Batch_2,2662,024113933,,,,,FOL,Neck swelling,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0411,NICRH,NICRH_Batch_2,2664,24113836,,,,,FOL,Cervical lymph node,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0412,NICRH,NICRH_Batch_2,2665,001,,,,,FOL,Cervical lymph node,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0413,NICRH,NICRH_Batch_2,2666,001,,,,,FOL,CUP,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0414,NICRH,NICRH_Batch_2,2668,001,,,,,FOL,rt vocal cord,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0415,NICRH,NICRH_Batch_2,2669,2411000191,,,,,FOL,MNN,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0416,NICRH,NICRH_Batch_2,2670,001,,,,,FOL,Ca larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0417,NICRH,NICRH_Batch_2,2671,001,,,,,FOL,,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0418,NICRH,NICRH_Batch_2,2672,001,,,,,FOL,,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0419,NICRH,NICRH_Batch_2,2674,2411002045,,,,,FOL,Rt. Glottic growth,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0420,NICRH,NICRH_Batch_2,2675,2411002569,,,,,FOL,CA larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0421,NICRH,NICRH_Batch_2,2676,opd pts,,,,,FOL,supraglottic growth,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0422,NICRH,NICRH_Batch_2,2678,2411002439,,,,,FOL,Ca Thyroid,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0423,NICRH,NICRH_Batch_2,2679,2312022988,,,,,FOL,CA pyriform fossa,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0424,NICRH,NICRH_Batch_2,2680,001,,,,,FOL,Ca BOT,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0425,NICRH,NICRH_Batch_2,2682,2411005320,,,,,FOL,Rt supraglottic growth,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0426,NICRH,NICRH_Batch_2,2687,22022134,,,,,FOL,MMN,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0427,NICRH,NICRH_Batch_2,2689,001,,,,,FOL,,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0428,NICRH,NICRH_Batch_2,2692,2412000055,,,,,FOL,Voice Change,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0429,NICRH,NICRH_Batch_2,2694,2412000069,,,,,FOL,MNN,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0430,NICRH,NICRH_Batch_2,2695,2412000123,,,,,FOL,Neck swelling,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0431,NICRH,NICRH_Batch_2,2696,001,,,,,FOL,Ca larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0432,NICRH,NICRH_Batch_2,2698,001,,,,,FOL,Ca larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0433,NICRH,NICRH_Batch_2,2700,001,,,,,FOL,Ca left vocal cord,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0434,NICRH,NICRH_Batch_2,2701,001,,,,,FOL,Ca larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0435,NICRH,NICRH_Batch_2,2702,001,,,,,FOL,Voice change,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0436,NICRH,NICRH_Batch_2,2703,2412000580,,,,,FOL,,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0437,NICRH,NICRH_Batch_2,2704,2412000581,,,,,FOL,,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0438,NICRH,NICRH_Batch_2,2705,001,,,,,FOL,,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0439,NICRH,NICRH_Batch_2,2706,001,,,,,FOL,,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0440,NICRH,NICRH_Batch_2,2707,001,,,,,FOL,,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0441,NICRH,NICRH_Batch_2,2708,241001420,,,,,FOL,Neck Swelling,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0442,NICRH,NICRH_Batch_2,2709,2412001432,,,,,FOL,MNN,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0443,NICRH,NICRH_Batch_2,2710,2412001386,,,,,FOL,Left vocal cord pasly,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0444,NICRH,NICRH_Batch_2,2711,231200257,,,,,FOL,ca vocal cord,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0445,NICRH,NICRH_Batch_2,2716,24121469,,,,,FOL,Ca. Larynx,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0446,NICRH,NICRH_Batch_2,2722,001,,,,,FOL,supraglottic growth,Default,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0447,NICRH,NICRH_Batch_2,2723,24183146,,,,,FOL,CA BOT,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0448,NICRH,NICRH_Batch_2,2725,2412002170,,,,,FOL,Ca Rt Tonsil,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0449,NICRH,NICRH_Batch_2,2726,001,,,,,FOL,voice change,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0450,NICRH,NICRH_Batch_2,2727,opd pt,,,,,FOL,Rtl supraclavicular lymph node,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0451,NICRH,NICRH_Batch_2,2730,24122769,,,,,FOL,MMN,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0452,NICRH,NICRH_Batch_2,2731,2412002814,,,,,FOL,Ca. Larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0453,NICRH,NICRH_Batch_2,2732,001,,,,,FOL,Unknown primary,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0454,NICRH,NICRH_Batch_2,2733,24122814,,,,,FOL,Ca larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0455,NICRH,NICRH_Batch_2,2734,001,,,,,FOL,Ca. Larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0456,NICRH,NICRH_Batch_2,2736,2412002817,,,,,FOL,,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0457,NICRH,NICRH_Batch_2,2737,2412002814,,,,,FOL,Ca Rt pyriform fossa,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0458,NICRH,NICRH_Batch_2,2739,001,,,,,FOL,Ca larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0459,NICRH,NICRH_Batch_2,2741,2412003183,,,,,FOL,Ca Esophagus,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0460,NICRH,NICRH_Batch_2,2742,2412003315,,,,,FOL,Tonsillar growth,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0461,NICRH,NICRH_Batch_2,2743,2412006322,,,,,FOL,Ca larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0462,NICRH,NICRH_Batch_2,2744,2412003318,,,,,FOL,ca Larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0463,NICRH,NICRH_Batch_2,2745,2412003254,,,,,FOL,Ca Lung,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0464,NICRH,NICRH_Batch_2,2747,001,,,,,FOL,,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0465,NICRH,NICRH_Batch_2,2748,001,,,,,FOL,Voice change,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0466,NICRH,NICRH_Batch_2,2750,2412004047,,,,,FOL,Ca. Larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0467,NICRH,NICRH_Batch_2,2752,001,,,,,FOL,Ca larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0468,NICRH,NICRH_Batch_2,2753,24124149,,,,,FOL,Ca. Larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0469,NICRH,NICRH_Batch_2,2754,24124128,,,,,FOL,Ca BOT,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0470,NICRH,NICRH_Batch_2,2755,001,,,,,FOL,Ca Larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0471,NICRH,NICRH_Batch_2,2756,001,,,,,FOL,Ca larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0472,NICRH,NICRH_Batch_2,2757,001,,,,,FOL,Ca Tonsil with neck node,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0473,NICRH,NICRH_Batch_2,2759,001,,,,,FOL,Neck Swelling,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0474,NICRH,NICRH_Batch_2,2760,2412004401,,,,,FOL,MNN left,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0475,NICRH,NICRH_Batch_2,2761,2412004283,,,,,FOL,Ca larynx,NICRH,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0476,NICRH,NICRH_Batch_2,2814,2501002145,,,,,FOL,,NICRH,Pentax,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0477,NICRH,NICRH_Batch_2,2816,2501002078,,,,,FOL,Ca. BOT,NICRH,Pentax,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0478,NICRH,NICRH_Batch_2,2817,2501002091,,,,,FOL,Ca. P. Fossa,NICRH,Pentax,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0479,NICRH,NICRH_Batch_2,2820,0251002107,,,,,FOL,Ca. Larynx.,NICRH,Pentax,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0480,NICRH,NICRH_Batch_2,2823,001,,,,,FOL,Ca. P. Fossa,NICRH,Pentax,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0481,NICRH,NICRH_Batch_2,2827,25100312,,,,,FOL,Ca. Rt pyriform fossa,NICRH,Pentax,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0482,NICRH,NICRH_Batch_2,2828,001,,,,,FOL,,NICRH,Pentax,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0483,NICRH,NICRH_Batch_2,2831,2501004223,,,,,FOL,Ca BOT,NICRH,Pentax,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0484,NICRH,NICRH_Batch_2,2832,251002375,,,,,FOL,CA Epiglottis,NICRH,Pentax,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0485,NICRH,NICRH_Batch_2,2837,001,,,,,FOL,,NICRH,Pentax,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0486,NICRH,NICRH_Batch_2,2840,251002400,,,,,FOL,Ca BOT,NICRH,Pentax,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0487,NICRH,NICRH_Batch_2,2843,001,,,,,FOL,,NICRH,Pentax,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0488,NICRH,NICRH_Batch_2,2844,2501002886,,,,,FOL,Ca Rt neck Mass,NICRH,Pentax,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0489,NICRH,NICRH_Batch_2,2845,2501000266,,,,,FOL,MMM [left],NICRH,Pentax,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0490,NICRH,NICRH_Batch_2,2846,249002286,,,,,FOL,Ca. left Vocal Cord,NICRH,Pentax,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0491,NICRH,NICRH_Batch_2,2848,2501002891,,,,,FOL,,NICRH,Pentax,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0492,NICRH,NICRH_Batch_2,2851,2501003630,,,,,FOL,Carcinoma Tongue,NICRH,Pentax,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0493,NICRH,NICRH_Batch_2,2852,2501005917,,,,,FOL,Neck Swelling,NICRH,Pentax,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0494,NICRH,NICRH_Batch_2,2853,2501003638,,,,,FOL,Ca left tonsil,NICRH,Pentax,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0495,NICRH,NICRH_Batch_2,2856,2501003644,,,,,FOL,Rt vocal cord,NICRH,Pentax,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0496,NICRH,NICRH_Batch_2,2912,2502000755,,,,,FOL,Lt .Vocal cord,,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0497,NICRH,NICRH_Batch_2,2914,2502000735,,,,,FOL,Ca Nasopharynx,,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0498,NICRH,NICRH_Batch_2,2920,Free,,,,,FOL,Voice Change,,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0499,NICRH,NICRH_Batch_2,2922,2501002978,,,,,FOL,Atypical lipomatous tumour,,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0500,NICRH,NICRH_Batch_2,2923,2311004828,,,,,FOL,Ca. Larynx.,,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0501,NICRH,NICRH_Batch_2,2924,2310000823,,,,,FOL,Ca. Larynx.,,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0502,NICRH,NICRH_Batch_2,2925,2312000913,,,,,FOL,Ca. Larynx.,,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0503,NICRH,NICRH_Batch_2,2927,2502002070,,,,,FOL,Neck Swelling,,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0504,NICRH,NICRH_Batch_2,2928,2502002042,,,,,FOL,Neck Swelling,,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0505,NICRH,NICRH_Batch_2,2929,2502002129,,,,,FOL,ca vocal cord,,OLYMPUS -ENF-VT3,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0506,Labaid,Labaid,217,10053456.0,MD ALAMGIR HOSSAIN,65.0,Male,1/7/2025,FIBEROPTIC LARYNGOSCOPY,Change of voice,Professor.(Dr).Ehteshamul Haque,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,White coating in both vocal cord. Both vocal cord are mobile,0,Normal,0,Normal,1,Adequate .
+BGD_0507,Labaid,Labaid,218,10051266.0,MD. AZMOL HUSSAIN CHOWDHURY,59.0,Male,1/8/2025,FIBEROPTIC LARYNGOSCOPY,Ca. Pyriform Fossa (LT),Prof Dr Md Ehteshamul Haque,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0508,Labaid,Labaid,219,10050062.0,MD. MIZANUR RAHMAN,53.0,Male,1/8/2025,FIBEROPTIC LARYNGOSCOPY,post ct rt .  ca left supraglottic  region,Prof(Dr).Brig.Gen Md.Yousuf Ali,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0509,Labaid,Labaid,220,nan,BABU AHMED,71.0,Male,1/8/2025,FIBEROPTIC LARYNGOSCOPY,Change of voice for 6  months,,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0510,Labaid,Labaid,223,nan,,51.0,Male,1/11/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0511,Labaid,Labaid,224,10047603.0,ANOWAR HOSSAIN,35.0,Female,1/13/2025,FIBEROPTIC LARYNGOSCOPY,Follow up case of post rt of ca left vocal cord,Prof Dr Md Ehteshamul Haque,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0512,Labaid,Labaid,225,nan,,71.0,Male,1/13/2025,,,Dr. AFM Kamal Uddin,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0513,Labaid,Labaid,226,10038216.0,MRS. HAMIDA BEGUM,45.0,Female,1/15/2025,FIBEROPTIC LARYNGOSCOPY,Follow Up ( Recurrent Ca larynx Lt vocal cord ),Prof Dr Md Ehteshamul Haque,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0514,Labaid,Labaid,227,10056373.0,MD RIFAT,19.0,Male,1/18/2025,FIBEROPTIC LARYNGOSCOPY,Post of case of rt. vocal cord lesion.,,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0515,Labaid,Labaid,228,10056375.0,MRS.NADIA HUSSAIN,40.0,Female,1/18/2025,FIBEROPTIC LARYNGOSCOPY,Procedure :,,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0516,Labaid,Labaid,229,nan,,41.0,Male,1/19/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0517,Labaid,Labaid,230,10033025.0,MR. RUP MIAH,71.0,Male,1/20/2025,FIBEROPTIC LARYNGOSCOPY,Follow up (ca left pyriform fossa) Post ccrt,Prof. Qazi Mushtaq Hussain,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0518,Labaid,Labaid,231,nan,MR. ABDUL MOZID,75.0,Male,1/20/2025,FIBEROPTIC LARYNGOSCOPY,lymphoma in r naso pharynx  post ct,,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0519,Labaid,Labaid,232,10056509.0,MRS.DIPALI ROY,83.0,Female,1/20/2025,FIBEROPTIC LARYNGOSCOPY,Procedure :,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,RT VC Fixed.,0,Normal,0,Normal,1,Adequate .
+BGD_0520,Labaid,Labaid,233,nan,,,Male,1/22/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0521,Labaid,Labaid,234,10056753.0,MR.ABDUL HALIM,45.0,Male,1/25/2025,FIBEROPTIC LARYNGOSCOPY,Procedure :,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,Polyp in RT Side.,0,Normal,0,Normal,1,Adequate .
+BGD_0522,Labaid,Labaid,236,nan,,59.0,Others,1/27/2025,,,Dr. AFM Kamal Uddin,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0523,Labaid,Labaid,237,10035085.0,MR.ANOWAR HOSSAIN,52.0,Male,2/1/2025,FIBEROPTIC LARYNGOSCOPY,FOLLOW UP  ( CA OF LT VOCAL CORD  ),Prof(Dr).Brig.Gen Md.Yousuf Ali,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0524,Labaid,Labaid,238,10048195.0,MR. MANINDRA LAL KARMAKAR,72.0,Male,2/5/2025,FOL,Procedure :,,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0525,Labaid,Labaid,239,10057340.0,shafiqul islam,62.0,Male,2/5/2025,FIBEROPTIC LARYNGOSCOPY,Ca vocal cord,,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0526,Labaid,Labaid,241,10057437.0,MRS. NASIMA AKTER,44.0,Female,2/8/2025,FIBEROPTIC LARYNGOSCOPY,Procedure :,,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0527,Labaid,Labaid,243,10057836.0,MOHAMMAD GIAS UDDIN,46.0,Male,2/16/2025,FIBEROPTIC LARYNGOSCOPY,Procedure :,,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0528,Labaid,Labaid,244,10047904.0,ATM ABDUL MATIN,59.0,Male,2/17/2025,FIBEROPTIC LARYNGOSCOPY,Ca Rt vocal Cord,Prof(Dr).Brig.Gen Md.Yousuf Ali,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0529,Labaid,Labaid,245,nan,,68.0,Male,2/17/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0530,Labaid,Labaid,246,10014847.0,ZIBUN NESA,59.0,Female,2/17/2025,FIBEROPTIC LARYNGOSCOPY,Carcinoma Pharynx Invasive squamous cell carcinoma,Prof Dr Md Ehteshamul Haque,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0531,Labaid,Labaid,247,10057941.0,MRS. RIMI AKTER,25.0,Female,2/17/2025,FIBEROPTIC LARYNGOSCOPY,Procedure :,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,? nodule in RT VC.,0,Normal,0,Normal,1,Adequate .
+BGD_0532,Labaid,Labaid,248,nan,,52.0,Male,2/18/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0533,Labaid,Labaid,249,nan,,46.0,Male,2/19/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0534,Labaid,Labaid,250,10058136.0,MD. HARUN,55.0,Male,2/20/2025,FIBEROPTIC LARYNGOSCOPY,Procedure :,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0535,Labaid,Labaid,251,nan,,67.0,Male,2/22/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0536,Labaid,Labaid,252,10008959.0,MD. AWAL HOSSAIN,60.0,Male,2/24/2025,FIBEROPTIC LARYNGOSCOPY,follow up case of post CCRT sq cell ca rt. retromolar trigone,Professor.(Dr).Ehteshamul Haque,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0537,Labaid,Labaid,253,nan,MST. LUTFUN NAHAR,57.0,Male,2/24/2025,FIBEROPTIC LARYNGOSCOPY,CA  LUNG  (RIGHT),Professor.(Dr).Ehteshamul Haque,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0538,Labaid,Labaid,255,nan,,68.0,Female,2/24/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0539,Labaid,Labaid,256,10026006.0,MR. HAJI HANIF MIAH,71.0,Male,2/26/2025,FIBEROPTIC LARYNGOSCOPY,Ca left vocal cord  post RT,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0540,Labaid,Labaid,258,10058532.0,MRS. MONWARA BEGUM,70.0,Female,3/1/2025,FIBEROPTIC LARYNGOSCOPY,Procedure :,,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0541,Labaid,Labaid,259,10058302.0,MD. SHOMSUDDIN,68.0,Male,3/1/2025,FIBEROPTIC LARYNGOSCOPY,Procedure :,Prof Dr Md Ehteshamul Haque,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0542,Labaid,Labaid,260,nan,,80.0,Female,3/1/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0543,Labaid,Labaid,261,10058583.0,MD.ZAHIRUL ISLAM,65.0,Male,3/1/2025,FIBEROPTIC LARYNGOSCOPY,Procedure :,,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,Ulcerative lesion in left VC ant comissure RT VC,0,Normal,0,Normal,1,Adequate .
+BGD_0544,Labaid,Labaid,262,nan,,19.0,Male,3/3/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0545,Labaid,Labaid,263,nan,,50.0,Male,3/3/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0546,Labaid,Labaid,264,10058754.0,MR. DHOLU DALI,75.0,Male,3/5/2025,FIBEROPTIC LARYNGOSCOPY,Ca vocal cord (Left),,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,Ulcerative growth in LT VC extend into ant comissure and ant side of RT vc.,0,Normal,0,Normal,1,Adequate .
+BGD_0547,Labaid,Labaid,265,10053647.0,MR. SUNIL CHANDRA PAUL,71.0,Male,3/8/2025,FIBEROPTIC LARYNGOSCOPY,Ca- Right pyriform fossa,Prof. Qazi Mushtaq Hussain,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0548,Labaid,Labaid,266,10058882.0,MR. SIDDIQUR RAHMAN,69.0,Male,3/9/2025,FIBEROPTIC LARYNGOSCOPY,Procedure :,,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0549,Labaid,Labaid,267,10058896.0,MR.ABDUL GONI,41.0,Male,3/9/2025,FIBEROPTIC LARYNGOSCOPY,Change of voice,,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0550,Labaid,Labaid,268,100651180.0,MD. EYASIN,25.0,Male,3/9/2025,FIBEROPTIC LARYNGOSCOPY,Procedure :,Prof Dr Md Ehteshamul Haque,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0551,Labaid,Labaid,269,nan,,55.0,Male,3/12/2025,,,Prof Dr Md Ehteshamul Haque,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0552,Labaid,Labaid,270,10044808.0,SABITA PAUL,60.0,Female,3/13/2025,FIBEROPTIC LARYNGOSCOPY,"Carcinoma Left Tosil , Post CCRT",Prof. Qazi Mushtaq Hussain,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0553,Labaid,Labaid,271,10016619.0,MD. SHAHIDUL ALAM,61.0,Male,3/15/2025,FIBEROPTIC LARYNGOSCOPY,follow up,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0554,Labaid,Labaid,272,10059120.0,ABDUL HOQUE,55.0,Male,3/15/2025,FIBEROPTIC LARYNGOSCOPY,Procedure :,,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,Ulcerative lesion in RT VC ANT commissre involved.,0,Normal,0,Normal,1,Adequate .
+BGD_0555,Labaid,Labaid,273,10049956.0,MR. MAFUZAL HAQUE,66.0,Male,3/17/2025,FIBEROPTIC LARYNGOSCOPY,Ca Pyrifrom fossa,Prof(Dr).Brig.Gen Md.Yousuf Ali,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0556,Labaid,Labaid,274,10031632.0,BISWAJIT PAUL,50.0,Male,3/17/2025,FIBEROPTIC LARYNGOSCOPY,Follow up of Ca LT Vocal Cord,Prof(Dr).Brig.Gen Md.Yousuf Ali,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,left hemilarynx fixed,0,Normal,0,Normal,1,Adequate .
+BGD_0557,Labaid,Labaid,275,nan,,,Male,3/17/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0558,Labaid,Labaid,276,nan,MR. ABU BAKOR,15.0,Male,3/17/2025,FIBEROPTIC LARYNGOSCOPY,Change of voice,,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0559,Labaid,Labaid,277,10045708.0,MD. RAHMAN ALI,79.0,Male,3/19/2025,FIBEROPTIC LARYNGOSCOPY,Ca left Pyriform fossa  post RTCT,,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0560,Labaid,Labaid,278,nan,,27.0,Female,3/19/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0561,Labaid,Labaid,279,nan,,69.0,Male,3/19/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0562,Labaid,Labaid,280,10059525.0,MD. ABDUR RAHMAN,47.0,Male,3/24/2025,FIBEROPTIC LARYNGOSCOPY,Procedure :,,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0563,Labaid,Labaid,281,10033025.0,MR.RUP MIAH,71.0,Male,3/25/2025,FIBEROPTIC LARYNGOSCOPY,Follow up (ca left pyriform fossa) Post ccrt,Prof. Qazi Mushtaq Hussain,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0564,Labaid,Labaid,282,nan,,59.0,Male,3/25/2025,,,Prof(Dr).Brig.Gen Md.Yousuf Ali,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0565,Labaid,Labaid,284,10059769.0,MD.RAJON MIYA,31.0,Male,4/5/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0566,Labaid,Labaid,285,nan,,47.0,Male,4/5/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0567,Labaid,Labaid,286,10055108.0,MD. MOFIZUL ISLAM,61.0,Male,4/7/2025,FOL- FIBREOPTIC LARYNGOSCOPY,post rtct case of ca left vocal cord,,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0568,Labaid,Labaid,287,10055053.0,ZEBUNNAHAR  LUNA,36.0,Male,4/7/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Ca rt pyrifrom fossa with NN mets,Prof. Qazi Mushtaq Hussain,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0569,Labaid,Labaid,288,nan,,54.0,Male,4/7/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0570,Labaid,Labaid,289,nan,,,Female,4/7/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0571,Labaid,Labaid,290,nan,RASHED ALAM,43.0,Male,4/7/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Haemoptysis,Dr. AFM Kamal Uddin,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,1,Oedematous.,1,"Right-Normal, Left-Absent.",0,Normal,1,Normal. Note- Bleeding commingout from lower respiratory tract,1,Adequate .
+BGD_0572,Labaid,Labaid,291,nan,,72.0,Male,4/8/2025,,,Dr. AFM Kamal Uddin,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0573,Labaid,Labaid,292,nan,,76.0,Male,4/9/2025,,,Dr. AFM Kamal Uddin,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0574,Labaid,Labaid,293,10060008.0,NUSRAT JAHAN SINTHIA,26.0,Female,4/9/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Change of voice for 7 months,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,Both VC thickened .polypoidal change in both VC .,0,Normal,0,Normal,1,Adequate .
+BGD_0575,Labaid,Labaid,294,10060083.0,ABU BAKAR SIDDIK,36.0,Male,4/12/2025,FOL- FIBREOPTIC LARYNGOSCOPY,RT. VOCAL CORD CARCINOMA. POST RT FOLLOW UP,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0576,Labaid,Labaid,295,nan,,50.0,Male,4/13/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0577,Labaid,Labaid,296,10054648.0,MD. NAZIM UDDIN BHUIYAN,66.0,Male,4/15/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Ca larynx (Glottic) Post CCRT,Dr.Mirza Md.Shakhawat Hossain,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0578,Labaid,Labaid,297,10053062.0,MD. FORID MIAH,65.0,Male,4/15/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Ca larynx (Glottic extension to supraglottic) invasive sq cell c,Professor.(Dr).Ehteshamul Haque,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0579,Labaid,Labaid,299,10033186.0,"MR,MD.MONIRUZAMAN",51.0,Male,4/16/2025,FOL-FIBEROPTIC LARYNGOSCOPY,Ca  LT. vocal cord ( Invasive Squamous cell carcinoma Gr-1),,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0580,Labaid,Labaid,300,10056753.0,Mr. Abdul Halim,45.0,Male,4/16/2025,FIBEROPTIC LARYNGOSCOPY,Procedure :,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,Suspicious growth in Rt Vocal Cord.,0,Normal,0,Normal,1,Adequate .
+BGD_0581,Labaid,Labaid,301,10054765.0,MD ABUL KASHEM FAKIR,90.0,Male,4/19/2025,FIBEROPTIC LARYNGOSCOPY,Ca Larynx ( Supraglottic),,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,RT VC Movement restricted.,0,Normal,0,Normal,1,Adequate .
+BGD_0582,Labaid,Labaid,304,10039356.0,Mr. Abdul Noor,65.0,Male,4/23/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Ca RT pyriform  fossa,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,RT VC movement is rduced compare to left.,0,Normal,0,Normal,1,Adequate .
+BGD_0583,Labaid,Labaid,305,nan,MRS. RASHIDA BEGUM,60.0,Male,4/23/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Pain and swelling in right side of the neek,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0584,Labaid,Labaid,307,10001925.0,MR. Faruk Hossain,49.0,Male,4/26/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Carcinoma Right Pyrifrom Fossa with LN metastasis,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0585,Labaid,Labaid,308,10005047.0,MD. AZIM MIAH,49.0,Male,4/27/2025,FOL- FIBREOPTIC LARYNGOSCOPY,"Follow up case of Ca Larynx,",Prof(Dr).Brig.Gen Md.Yousuf Ali,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,1,"Right aryepiglottic fold is fibrosed. No focal lesion was found, Left AEF appeared normal with superaded fungal infection.",0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0586,Labaid,Labaid,309,nan,,66.0,Male,4/28/2025,,,Prof. Qazi Mushtaq Hussain,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0587,Labaid,Labaid,310,nan,PROF ABDUIL HAI,84.0,Male,5/3/2025,FOL,Occasoinal haemoptysis following cough,Dr. AFM Kamal Uddin,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0588,Labaid,Labaid,312,nan,,50.0,Male,5/4/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0589,Labaid,Labaid,313,10061075.0,SK HASIBUL BARI,65.0,Male,5/5/2025,FOL,Procedure :,Dr. AFM Kamal Uddin,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,RT VC Small nodule.,0,Normal,0,Normal,1,Adequate .
+BGD_0590,Labaid,Labaid,315,10061568.0,MR MD ALI AHAMED,67.0,Male,5/7/2025,FOL-FIBEROPTIC LARYNGOSCOPY,Procedure :,,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,LEFT vc MOVEMENT RESTRICTED.,0,Normal,0,Normal,1,Adequate .
+BGD_0591,Labaid,Labaid,317,10061704.0,MR. ABDUL MATIN,61.0,Male,5/10/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,,Olympus Cv-1500,0,Normal,1,Left BOT Suspicious lesion,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0592,Labaid,Labaid,318,10055784.0,MR.SK SHAHID HASAN,68.0,Male,5/10/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Ca Base of Tongue,,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0593,Labaid,Labaid,319,10061711.0,MOHAMMAD REZA,,Male,5/10/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Metastatic Papillary Carcinoma Of Thyroid,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,Left VC movement restricted.,0,Normal,0,Normal,1,Adequate .
+BGD_0594,Labaid,Labaid,320,10051700.0,BEGUM  LUTFUN NAHAR,58.0,Male,5/11/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Ca Lt Tonsil,Prof(Dr).Brig.Gen Md.Yousuf Ali,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,1,Oedematous. No focal lesion was found,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0595,Labaid,Labaid,321,10061827.0,MST. HABIBA AKHTER,32.0,Female,5/12/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0596,Labaid,Labaid,322,10061820.0,MD IDRIS MIAH,80.0,Male,5/12/2025,FOL- FIBREOPTIC LARYNGOSCOPY,,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0597,Labaid,Labaid,323,nan,ATM ABDUL MATIN,59.0,Male,5/12/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0598,Labaid,Labaid,329,nan,,31.0,Male,5/17/2025,,,Prof(Dr).Brig.Gen Md.Yousuf Ali,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0599,Labaid,Labaid,331,nan,Mr. MD.FAKRUDDIN CHOWDHURY,,Male,5/17/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,Prof(Dr).Brig.Gen Md.Yousuf Ali,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0600,Labaid,Labaid,332,10062105.0,MR. ABDUR RAZZAK,56.0,Male,5/18/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Ca left vocal cord  post rt. ct,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0601,Labaid,Labaid,333,10061429.0,MRS. RAZIA BEGUM,64.0,Female,5/18/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Chronic cough evaluation,Professor.(Dr).Ehteshamul Haque,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0602,Labaid,Labaid,334,nan,ENGR.MD ALI AKBAR ABIR,47.0,Male,5/18/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Change of voice 6 months,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0603,Labaid,Labaid,335,10004196.0,MD.ABDUL MOTALEB SHIKDER,71.0,Male,5/19/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0604,Labaid,Labaid,336,10062154.0,MR. WALI  ULLAH,50.0,Male,5/19/2025,FOL- FIBREOPTIC LARYNGOSCOPY,follow up of left  vocal cord polyp post operative,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0605,Labaid,Labaid,337,nan,,62.0,Female,5/19/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0606,Labaid,Labaid,338,10062276.0,MR. ASHOKE KUMAR BISWAS,52.0,Male,5/21/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0607,Labaid,Labaid,340,10062435.0,MR.MAFIZUR RAHMAN,52.0,Male,5/24/2025,FOL- FIBREOPTIC LARYNGOSCOPY,DYSPHAGIA,,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0608,Labaid,Labaid,341,10062441.0,MR. SHUMON KORMOKAR,37.0,Male,5/24/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Foreign body sensation in the throat,,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0609,Labaid,Labaid,342,10057721.0,MD. SHAH ALAM,59.0,Male,5/25/2025,FOL- FIBREOPTIC LARYNGOSCOPY,FOLLOW UP  post rt ct case of ca rt tonsil,Professor.(Dr).Ehteshamul Haque,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0610,Labaid,Labaid,343,nan,MR. NAZMUL HASAN,24.0,Male,6/2/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Change of voice,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0611,Labaid,Labaid,344,10062627.0,MD DELOWAR HOSSAIN,55.0,Male,5/26/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Sudden arrest of voice,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,Normal. Rt,0,Normal,0,Normal,1,Adequate .
+BGD_0612,Labaid,Labaid,345,10062638.0,MRS. RESHMA BEGUM,40.0,Male,5/26/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0613,Labaid,Labaid,346,10056518.0,MRS. BADRUN NAHAR,59.0,Female,5/26/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Ca right Buccal Mucosa,,Olympus Cv-1500,0,Normal,1,Suspicius growth or swelling in Base of the tongue.,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0614,Labaid,Labaid,347,10062679.0,HAFEZ AHMED,65.0,Male,5/26/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,1,GROWTH IN LEFT AEF.,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0615,Labaid,Labaid,348,10062713.0,MRS. AKLIMA,35.0,Female,5/27/2025,FOL- FIBREOPTIC LARYNGOSCOPY,change of voice,,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0616,Labaid,Labaid,349,10062715.0,MR. BAREK KAZI,36.0,Male,5/27/2025,FOL- FIBREOPTIC LARYNGOSCOPY,some thing in the throat,,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0617,Labaid,Labaid,350,10062796.0,MR.GONUSH ADIKARY,65.0,Male,5/28/2025,FOL- FIBREOPTIC LARYNGOSCOPY,dysphagia,Professor.Dr. Md.Abu Hanif,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0618,Labaid,Labaid,351,nan,,76.0,Male,5/28/2025,,,Dr. AFM Kamal Uddin,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0619,Labaid,Labaid,354,10026102.0,MRS.FATEMA  BAKI,63.0,Female,6/2/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Right sided neck swelling,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0620,Labaid,Labaid,355,10062058.0,MS. MONOWARA BEGUM,49.0,Female,6/4/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,,,0,Normal,0,Normal,0,Normal,1,Normal .,1,Normal. Vocal Cord Left VC Palsy,0,Normal,0,Normal,1,Normal. Advice Broncoscopy.,1,Adequate .
+BGD_0621,Labaid,Labaid,356,10063399.0,MST. SALMA CHOWDHURY,50.0,Female,6/14/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0622,Labaid,Labaid,357,10063402.0,MR. SAB MIA,53.0,Male,6/14/2025,FOL- FIBREOPTIC LARYNGOSCOPY,follow up  post rt left vocal cord  carcinoma,,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0623,Labaid,Labaid,358,10063409.0,MD. DULAL MIA,40.0,Male,6/14/2025,FOL- FIBREOPTIC LARYNGOSCOPY,DYSPHAGIA  due to fish bone swallow 8 years back.,,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0624,Labaid,Labaid,359,10063410.0,MD. SHAWON,23.0,Male,6/14/2025,FOL- FIBREOPTIC LARYNGOSCOPY,H/o fish  bone in the throat rt side.,,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0625,Labaid,Labaid,361,nan,Mr. Harunur Rashid,44.0,Male,6/14/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0626,Labaid,Labaid,362,10063426.0,MD.YUSUF RANA,54.0,Male,6/14/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0627,Labaid,Labaid,363,10063435.0,MR. SIRAZUL HAQUE,65.0,Male,6/14/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,RT Vocal Cord Palsy,0,Normal,0,Normal,1,Adequate .
+BGD_0628,Labaid,Labaid,364,10063523.0,"MR, ABDUS SALAM",59.0,Male,6/16/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,Professor.Dr. Md.Abu Hanif,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0629,Labaid,Labaid,365,10063526.0,MR. MOTIUR RAHMAN,60.0,Male,6/16/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,Professor.Dr. Md.Abu Hanif,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0630,Labaid,Labaid,366,10056932.0,MR. SHAMSUL HAQUE,56.0,Male,6/16/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Ca left vocal cord  Post rtct,Prof(Dr).Brig.Gen Md.Yousuf Ali,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0631,Labaid,Labaid,367,10063534.0,MR.MD.KHONKON,,Male,6/16/2025,FOL- FIBREOPTIC LARYNGOSCOPY,change of voice,,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0632,Labaid,Labaid,368,10063535.0,MRS. NAZMA,37.0,Female,6/16/2025,FOL- FIBREOPTIC LARYNGOSCOPY,,Professor.Dr. Md.Abu Hanif,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0633,Labaid,Labaid,369,nan,,49.0,Male,6/16/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0634,Labaid,Labaid,370,10063541.0,MR. ENAMUL HAQUE,68.0,Male,6/16/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,,,0,Normal,0,Normal,0,Normal,1,Ulcerative lesion in lingual surface of epiglottis invovement in RT valecula also..,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0635,Labaid,Labaid,371,nan,,60.0,Male,6/16/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0636,Labaid,Labaid,372,10057937.0,MD.MOTIUR RAHMAN,68.0,Male,6/16/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0637,Labaid,Labaid,373,10063588.0,MRS.FERDOUSI ARA SHIRIN,59.0,Female,6/17/2025,FOL- FIBREOPTIC LARYNGOSCOPY,CHANGE OF VOICE,,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0638,Labaid,Labaid,374,10063567.0,MR. MUJAFFAR HOSSAIN,70.0,Male,6/17/2025,FOL- FIBREOPTIC LARYNGOSCOPY,neck mass in the rt side,Prof(Dr).Brig.Gen Md.Yousuf Ali,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0639,Labaid,Labaid,375,nan,MD. NAYEM MIAH,32.0,Male,6/17/2025,FOL- FIBREOPTIC LARYNGOSCOPY,CHANGE OF VOICE,Professor.Dr. Md.Abu Hanif,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0640,Labaid,Labaid,376,nan,MRS. JUMA AKTHER,,Female,6/17/2025,FOL- FIBREOPTIC LARYNGOSCOPY,CHANGE OF VOICE,Professor.Dr. Md.Abu Hanif,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0641,Labaid,Labaid,378,10061711.0,MOHAMMAD REZA,75.0,Male,6/18/2025,FOL-FIBEROPTIC LARYNGOSCOPY,Procedure :,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,Left VC movement restricted,0,Normal,0,Normal,1,Adequate .
+BGD_0642,Labaid,Labaid,379,10035123.0,MR. KABIR HOSSAIN,43.0,Male,6/21/2025,FOL-FIBEROPTIC LARYNGOSCOPY,Follow -up  (Ca Right Vocal Cord ),,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0643,Labaid,Labaid,380,nan,,68.0,Male,6/23/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0644,Labaid,Labaid,382,10054801.0,MD.SURUK MIA,55.0,Male,6/24/2025,FOL-FIBEROPTIC LARYNGOSCOPY,Ca left tonsil  post op  rt,Prof. Qazi Mushtaq Hussain,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0645,Labaid,Labaid,383,10063973.0,MD.SHAHJAHAN MIA,55.0,Male,6/24/2025,FOL-FIBEROPTIC LARYNGOSCOPY,Change of voice,Professor.Dr. Md.Abu Hanif,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,.,0,Normal,0,Normal,1,Adequate .
+BGD_0646,Labaid,Labaid,384,nan,,70.0,Female,6/24/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0647,Labaid,Labaid,385,nan,,54.0,Female,6/24/2025,,,Prof(Dr).Brig.Gen Md.Yousuf Ali,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0648,Labaid,Labaid,386,nan,,47.0,Male,6/24/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0649,Labaid,Labaid,388,nan,,60.0,Male,6/25/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0650,Labaid,Labaid,389,10041652.0,OMRIT BEGUM,71.0,Male,6/28/2025,FOL-FIBEROPTIC LARYNGOSCOPY,Follow up  (Ca Larynx Supraglottic),Professor.(Dr).Ehteshamul Haque,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0651,Labaid,Labaid,390,10064401.0,SANJIT DEY,45.0,Male,6/28/2025,FOL-FIBEROPTIC LARYNGOSCOPY,Change of voice,Professor.Dr. Md.Abu Hanif,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0652,Labaid,Labaid,391,10026231.0,MR TAZAMMEL,58.0,Male,6/28/2025,FOL-FIBEROPTIC LARYNGOSCOPY,Dysphagia,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0653,Labaid,Labaid,392,10064402.0,ARIF BISAS,44.0,Male,6/28/2025,FOL-FIBEROPTIC LARYNGOSCOPY,Dysphagia,Professor.Dr. Md.Abu Hanif,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0654,Labaid,Labaid,393,10064424.0,MD. SORAB UDDIN,62.0,Male,6/28/2025,FOL-FIBEROPTIC LARYNGOSCOPY,Procedure :,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,1,.,0,Normal,1,Inadequate .
+BGD_0655,Labaid,Labaid,395,10038073.0,MD. NASIR UDDIN,43.0,Male,6/29/2025,FOL- FIBREOPTIC LARYNGOSCOPY,follow up case of post ctrt  ca base - tongue,Prof(Dr).Brig.Gen Md.Yousuf Ali,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0656,Labaid,Labaid,396,nan,MD. NAZRUL ISLAM,82.0,Male,6/29/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Change of voice,Professor.Dr. Md.Abu Hanif,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0657,Labaid,Labaid,397,nan,,69.0,Male,6/29/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,1,NAD,1,Could not be seen,1,Compromised .
+BGD_0658,Labaid,Labaid,401,10063466.0,MRS. JOSNA AKTER,45.0,Female,7/5/2025,FIBEROPTIC LARYNGOSCOPY,Change of voice,Prof. Qazi Mushtaq Hussain,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0659,Labaid,Labaid,402,nan,,52.0,Male,7/5/2025,,,Prof(Dr).Brig.Gen Md.Yousuf Ali,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0660,Labaid,Labaid,404,10026006.0,HAZI HANIF MIAH,,Male,7/6/2025,FOL- FIBREOPTIC LARYNGOSCOPY,"Follow up of Ca Larynx, Left Glottic, post CTRT",,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0661,Labaid,Labaid,405,10047603.0,ANOWAR HOSSAIN,35.0,Male,7/7/2025,FOL- FIBREOPTIC LARYNGOSCOPY,FOLLOW UP ( Ca Larynx Lt  vocal cord ),Prof Dr Md Ehteshamul Haque,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0662,Labaid,Labaid,406,nan,RAFIQUL ISLAM,60.0,Male,7/7/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Rt vocal cord carcinoma post rtct,Professor.Dr. Md.Abu Hanif,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0663,Labaid,Labaid,407,10065132.0,MRS. RIMA AKTER,34.0,Female,7/7/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Change of voice,Professor.Dr. Md.Abu Hanif,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0664,Labaid,Labaid,409,nan,,29.0,Male,7/8/2025,,,Professor.Dr. Md.Abu Hanif,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0665,Labaid,Labaid,411,10057784.0,MD. ALTAB HOSSAIN,45.0,Male,7/9/2025,FOL-FIBEROPTIC LARYNGOSCOPY,FOLLOW UP  ( CA OF RT VOCAL CORD  ),Prof(Dr).Brig.Gen Md.Yousuf Ali,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0666,Labaid,Labaid,412,nan,MD TAJUL ISLAM,51.0,Male,7/12/2025,FOL-FIBEROPTIC LARYNGOSCOPY,Follow up  cup with neck mets lt. post op RtCt,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,.,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0667,Labaid,Labaid,413,10065452.0,MR. JAMEE THAKUR,62.0,Male,7/12/2025,FOL-FIBEROPTIC LARYNGOSCOPY,,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0668,Labaid,Labaid,414,10065489.0,"MD,RAFIQUR RAHMAN",72.0,Male,7/13/2025,FOL-FIBEROPTIC LARYNGOSCOPY,Change of voice,,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0669,Labaid,Labaid,415,10046060.0,AHM SAIDUR RAHMAN,70.0,Male,7/13/2025,FOL-FIBEROPTIC LARYNGOSCOPY,POST RTCT,,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0670,Labaid,Labaid,417,nan,,66.0,Male,7/13/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0671,Labaid,Labaid,418,10056582.0,MR. MD ZAKIR HOSSAIN,38.0,Male,7/14/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Carcinoma involving Right Retromolar &Tonsilar Area,Prof(Dr).Brig.Gen Md.Yousuf Ali,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0672,Labaid,Labaid,419,10065560.0,MD.FERDOUS,71.0,Male,7/14/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Change of voice for7-8 Years,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,1,Fungating lesion in subglottis area seems to arise from ant commissure.,1,Adequate .
+BGD_0673,Labaid,Labaid,420,10049482.0,IMAM SHARIF,56.0,Male,7/15/2025,FOL- FIBREOPTIC LARYNGOSCOPY,"Ca tonque, Sq cell ca, G-I, Dx on 14 Jan 16",Prof(Dr).Brig.Gen Md.Yousuf Ali,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0674,Labaid,Labaid,423,10065892.0,MD. ABDUL KUDDUS,52.0,Male,7/21/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Carcinoma Epiglottis,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Slough or crust in  laryngeal surface of epiglottis.,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0675,Labaid,Labaid,425,10065932.0,SM MORSHAD SELIM,54.0,Male,7/22/2025,FIBEROPTIC LARYNGOSCOPY,Procedure :,Prof(Dr).Brig.Gen Md.Yousuf Ali,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0676,Labaid,Labaid,426,10065960.0,MD. ATIUR RAHMAN,65.0,Male,7/23/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Suspected glottic growth under evaluation,Prof Dr Md Ehteshamul Haque,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,RT vocal cord Fungating lesion,0,Normal,0,Normal,1,Adequate .
+BGD_0677,Labaid,Labaid,429,10066179.0,MR. DIN MOHAMMAD,68.0,Male,7/26/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Change of voice,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,.,1,.,0,Normal,1,.
+BGD_0678,Labaid,Labaid,430,10031744.0,MD. ABDUS SATTAR,55.0,Male,7/26/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0679,Labaid,Labaid,431,10063487.0,MR. ABDUL MOZID KHAN,68.0,Male,7/28/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Ca Vocal cord (both),,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,1,NAD,0,Normal,1,Adequate .
+BGD_0680,Labaid,Labaid,433,10054765.0,MD ABUL KASHEM FAKIR,90.0,Male,7/28/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Ca Larynx  ( Supraglottic),Dr. AFM Kamal Uddin,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0681,Labaid,Labaid,434,nan,,,Male,7/28/2025,,,Dr. AFM Kamal Uddin,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0682,Labaid,Labaid,439,nan,MD. AZIZUL HOQ,79.0,Male,8/2/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,Prof Dr Md Ehteshamul Haque,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0683,Labaid,Labaid,440,10057149.0,MR. TOPON KUMAR DEY,56.0,Male,8/2/2025,FOL- FIBREOPTIC LARYNGOSCOPY,POST RT CT CA RT BUCCAL MUCOSA,Prof(Dr).Brig.Gen Md.Yousuf Ali,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0684,Labaid,Labaid,441,10066518.0,MRS. SELINA BEGUM,27.0,Female,8/2/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0685,Labaid,Labaid,442,10049956.0,MR.MAFUZAL HAQUE,66.0,Male,8/3/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Ca Pyrifrom fossa RT,Prof(Dr).Brig.Gen Md.Yousuf Ali,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0686,Labaid,Labaid,443,nan,SYED ABUL KASHEM,71.0,Male,8/4/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Change of voice,,Olympus Cv-1500,0,Normal,1,Ulcerative lesion in BOT and lingual surface of epiglottis.,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0687,Labaid,Labaid,444,10053862.0,HAZI RUHUL AMIN,70.0,Male,8/4/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Follow up case of Ca BOT,,Olympus Cv-1500,0,Normal,1,Normal. No focal lesion was found,0,Normal,1,Oedematous.,1,Oedematous,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0688,Labaid,Labaid,445,10057012.0,MD. ASLAM MOLLAH,54.0,Male,8/4/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Follow up case of Lymphoma neck,,Olympus Cv-1500,1,Mild congested.,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0689,Labaid,Labaid,447,10059680.0,MR. ABUL KASHEM,68.0,Male,8/6/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Carcinoma Larynx involbing Left Supraglottic Region,Prof(Dr).Brig.Gen Md.Yousuf Ali,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0690,Labaid,Labaid,448,10061756.0,MD.NASIR UDDIN HOWLADER,52.0,Male,8/9/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Anaplastic thyroid Carcinoma,Prof(Dr).Brig.Gen Md.Yousuf Ali,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0691,Labaid,Labaid,449,10058754.0,MR. DHOLU DALI,,Male,8/10/2025,FOL- FIBREOPTIC LARYNGOSCOPY,FOLLOW UP CA  lARYNX  LT GLOTTIC POST CCRT,,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,Mild congesion and oedema of both vocal cord with normal mobility. No focal lesion was found.,0,Normal,0,Normal,1,Adequate .
+BGD_0692,Labaid,Labaid,450,nan,,72.0,Male,8/11/2025,,,Dr. AFM Kamal Uddin,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,1,NAD.,1,NAD.,1,Adequate .
+BGD_0693,Labaid,Labaid,451,10066982.0,Mrs. khaleda akther,42.0,Male,8/11/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,LT VC Cyst,0,Normal,0,Normal,1,Adequate .
+BGD_0694,Labaid,Labaid,453,10066733.0,MD. SHAMSUL ISLAM,67.0,Male,8/16/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Ca Right Parotid,,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0695,Labaid,Labaid,454,10055784.0,MR. SK SHAHID HASAN,68.0,Male,8/16/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Ca Base Of Tongue,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0696,Labaid,Labaid,455,nan,,59.0,Female,8/17/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,1,NAD.,1,NAD.,1,Adequate .
+BGD_0697,Labaid,Labaid,456,10053062.0,MD. FORID MIAH,65.0,Male,8/18/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Ca Larynx (Glottic extension to supraglottic ),Professor.(Dr).Ehteshamul Haque,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0698,Labaid,Labaid,457,10047904.0,ATM ABDUL MATIN,60.0,Male,8/18/2025,FOL- FIBREOPTIC LARYNGOSCOPY,FOLLOW UP  ( CA OF RT VOCAL CORD  ),Prof(Dr).Brig.Gen Md.Yousuf Ali,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0699,Labaid,Labaid,458,10048364.0,MR. CHUNNU MIA,59.0,Male,8/18/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Follow up (Ca larynx Right vocal cord ),,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0700,Labaid,Labaid,459,10065892.0,Md .Abdul kuddus,62.0,Male,8/18/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,CRUST OR SLOUGH OR RESIDUAL IN LARYNGEAL SURFACE OF EPIGLOTTIS .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0701,Labaid,Labaid,460,nan,,37.0,Female,8/18/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0702,Labaid,Labaid,462,nan,PALASH CHANDRA MOJUMDER,43.0,Male,8/20/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0703,Labaid,Labaid,463,nan,Hasina parveen,51.0,Female,8/20/2025,FOL- FIBREOPTIC LARYNGOSCOPY,change of voice,Professor.Dr. Md.Abu Hanif,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0704,Labaid,Labaid,464,10067454.0,JAHEDA BEGUM,80.0,Female,8/20/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,,Olympus Cv-190,0,Normal,1,Ulcero proliferative growth in base of the tounge  also lingual surface of epiglottis,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0705,Labaid,Labaid,465,10067459.0,MR. ISMAIL HOSSAIN,42.0,Male,8/20/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0706,Labaid,Labaid,467,nan,MRS. SUNJIDA,42.0,Female,8/23/2025,FOL- FIBREOPTIC LARYNGOSCOPY,POST  RT CA TONGUE  RIGHT SIDE LATERAL MARGIN,Prof(Dr).Brig.Gen Md.Yousuf Ali,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0707,Labaid,Labaid,469,10013029.0,MRS. NAZMA AKTER,41.0,Female,8/23/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Follow up of Ca right  Vocal Cord,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0708,Labaid,Labaid,470,10031632.0,BISWAJIT PAUL,50.0,Male,8/23/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Follow up of Ca LT Vocal Cord,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0709,Labaid,Labaid,472,10067653.0,MD. MURAD HOSSAIN,65.0,Male,8/24/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Left upper neck swelling under evaluation,,Olympus Cv-1500,1,NAD.,0,Normal,1,NAD.,1,NAD .,1,NAD.,0,Normal,1,NAD.,1,NAD.,1,Adequate .
+BGD_0710,Labaid,Labaid,473,1006077.0,MD. FARUK KHAN,59.0,Male,8/25/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Ca Larynx ( Right Vocal Cord),,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0711,Labaid,Labaid,474,10067581.0,MOSHARROUF HOSSAIN,54.0,Male,8/25/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Change of voice,,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0712,Labaid,Labaid,475,10033025.0,MR.RUP CHAN MIAH,71.0,Male,8/27/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Ca left Pyriform fossa  POST RT. CT  FOLLOW UP,Prof. Qazi Mushtaq Hussain,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0713,Labaid,Labaid,476,10009532.0,MR. JAHANGIR ALAM,58.0,Male,8/30/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Ca left vocal cord,Prof(Dr).Brig.Gen Md.Yousuf Ali,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0714,Labaid,Labaid,477,nan,Mousomi akter,,Male,8/30/2025,FOL- FIBREOPTIC LARYNGOSCOPY,change  of voice,Professor.Dr. Md.Abu Hanif,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0715,Labaid,Labaid,478,10067966.0,NITUR,63.0,Male,8/31/2025,FOL- FIBREOPTIC LARYNGOSCOPY,"Huge Left Neck Swelling ,under evaluation",,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0716,Labaid,Labaid,479,nan,,32.0,Female,9/1/2025,,,Professor.Dr. Md.Abu Hanif,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0717,Labaid,Labaid,482,10062647.0,MR. OHIDUR RAHMAN,58.0,Male,9/6/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Ca Larynx,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0718,Labaid,Labaid,483,nan,,44.0,Male,9/6/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0719,Labaid,Labaid,484,10068277.0,MRS. KHALEDA AKTHER KONA,37.0,Female,9/6/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Change of voice for 8 months,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0720,Labaid,Labaid,485,nan,MD . DELUWAR,,Male,9/6/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0721,Labaid,Labaid,487,10060989.0,MR.MOHINUDDIN MOLLAH,60.0,Male,9/8/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Ca larynx,Prof(Dr).Brig.Gen Md.Yousuf Ali,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0722,Labaid,Labaid,488,10067737.0,MD. ABDUL BAQUI,65.0,Male,9/8/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,1,Normal. Vocal Cord.Ulcerative lesion in both vocal cord ant side .ant commissure also involve,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0723,Labaid,Labaid,490,nan,,76.0,Female,9/9/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,1,NAD.,1,NAD.,1,Adequate .
+BGD_0724,Labaid,Labaid,493,nan,MD.NURUL ISLAM MAZUMDER,86.0,Male,9/13/2025,FOL- FIBREOPTIC LARYNGOSCOPY,follow up ca rt pyriform fossa post ccrt.,Professor.Dr. Md.Abu Hanif,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0725,Labaid,Labaid,494,10068667.0,MAINUL ISLAM MIDUL,22.0,Male,9/13/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Change of voice,Professor.Dr. Md.Abu Hanif,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0726,Labaid,Labaid,495,10068666.0,MR. SHABBIR AHMED,50.0,Male,9/13/2025,FOL- FIBREOPTIC LARYNGOSCOPY,blood with cough,Professor.Dr. Md.Abu Hanif,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0727,Labaid,Labaid,496,10054913.0,MD. ABUL HOSSAIN,85.0,Male,9/13/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,Prof(Dr).Brig.Gen Md.Yousuf Ali,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0728,Labaid,Labaid,497,10062346.0,MR.LONG NGAN MRO,53.0,Male,9/13/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,Prof(Dr).Brig.Gen Md.Yousuf Ali,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,RT VC movement restricted.,1,RT Odema and crust.,0,Normal,1,Adequate .
+BGD_0729,Labaid,Labaid,498,nan,MISS ISHA,13.0,Female,9/13/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,Prof(Dr).Brig.Gen Md.Yousuf Ali,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0730,Labaid,Labaid,499,10060742.0,AKKAS MIAH,67.0,Male,9/14/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Ca base of tongue,Prof(Dr).Brig.Gen Md.Yousuf Ali,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0731,Labaid,Labaid,500,10059013.0,MRS. HOSNE ARA,52.0,Female,9/14/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Ca Lt lingual mucosa,Prof(Dr).Brig.Gen Md.Yousuf Ali,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0732,Labaid,Labaid,501,10061427.0,MUTAHAR HOSSAIN KHAN,77.0,Male,9/17/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Ca. Larynx (Supraglottic & Lt Vocal Cord),Prof Dr Md Ehteshamul Haque,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0733,Labaid,Labaid,502,10063850.0,KHALEDA BEGUM,51.0,Female,9/17/2025,FOL- FIBREOPTIC LARYNGOSCOPY,THYMOMA  OF ANTERIOR MEDIASTINAL MASS,Prof Dr Md Ehteshamul Haque,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0734,Labaid,Labaid,504,10068934.0,MD. SERAJUL ISLAM,38.0,Male,9/17/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Change of voice,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,Left vocal cord nodule,0,Normal,0,Normal,1,Adequate .
+BGD_0735,Labaid,Labaid,507,10044808.0,SABITA PAUL,60.0,Female,9/20/2025,FOL,"carcinoma left Tonsil , post CCRT",Prof. Qazi Mushtaq Hussain,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0736,Labaid,Labaid,508,10051700.0,BEGUM LUTFUN NAHAR,58.0,Female,9/21/2025,FOL,Ca Lt Tonsil,Prof(Dr).Brig.Gen Md.Yousuf Ali,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0737,Labaid,Labaid,509,10041034.0,YOUNUS ALI,62.0,Male,9/20/2025,FOL,Procedure :,Prof(Dr).Brig.Gen Md.Yousuf Ali,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0738,Labaid,Labaid,510,10062773.0,MR.NAZRUL ISLAM,60.0,Male,9/21/2025,FOL,Follow up Case of Ca BOT,Prof(Dr).Brig.Gen Md.Yousuf Ali,,1,NAD.,0,Normal,1,NAD.,1,NAD .,1,NAD.,0,Normal,1,NAD.,1,NAD.,1,Adequate .
+BGD_0739,Labaid,Labaid,511,10047603.0,ANOWAR HOSSAIN,35.0,Male,9/22/2025,FOL,FOLLOW UP ( Ca Larynx Lt  vocal cord ),Professor.(Dr).Ehteshamul Haque,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0740,Labaid,Labaid,512,10069116.0,TOFAZZAL HOSSAIN,64.0,Male,9/22/2025,FOL,Procedure :,Prof(Dr).Brig.Gen Md.Yousuf Ali,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0741,Labaid,Labaid,514,10069188.0,MR.HIMANGSHO KUMAR BA,48.0,Male,9/22/2025,FOL,Procedure :,,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,Left VC palsy,0,Normal,0,Normal,1,Adequate .
+BGD_0742,Labaid,Labaid,515,nan,,25.0,Male,9/22/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0743,Labaid,Labaid,516,nan,,55.0,Male,9/23/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0744,Labaid,Labaid,518,nan,,40.0,Male,9/27/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0745,Labaid,Labaid,519,10056932.0,MR. SHAMSUL HAQUE,56.0,Male,9/28/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Ca left Vocal cord Post rtct,Prof(Dr).Brig.Gen Md.Yousuf Ali,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0746,Labaid,Labaid,521,nan,,60.0,Male,9/28/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0747,Labaid,Labaid,522,nan,,23.0,Female,9/28/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,1,NAD.,1,NAD.,1,Adequate .
+BGD_0748,Labaid,Labaid,523,10069500.0,MR.MOJIBER RAHMAN,67.0,Male,9/29/2025,FIBEROPTIC LARYNGOSCOPY,Procedure :,,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,RT VC Fixed,1,Lesion  in  rt PFS,0,Normal,1,Adequate .
+BGD_0749,Labaid,Labaid,524,10069538.0,MOHAMMED RAFIQ,57.0,Male,9/30/2025,FIBEROPTIC LARYNGOSCOPY,NECK SWELLING IN THE RT SIDE,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,1,.,0,Normal,1,Adequate .
+BGD_0750,Labaid,Labaid,526,10063494.0,MR. ABU ZAHER BHUIYAN,64.0,Male,9/30/2025,FIBEROPTIC LARYNGOSCOPY,Procedure :,Prof(Dr).Brig.Gen Md.Yousuf Ali,,0,Normal,1,Thrush.,1,Thrush.,1,Normal .,0,Normal,1,"Left vocal cord palsy, no focal lesion",1,Thrush.,0,Normal,1,Adequate .
+BGD_0751,Labaid,Labaid,527,10060331.0,MD. SAHAB UDDIN,57.0,Male,10/1/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Ca Right retromolar region with LN metaatases,PROF Dr. Qamrunzzaman Chowdhury,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0752,Labaid,Labaid,528,10069729.0,MST. FATEMATUZ JAHAN,34.0,Female,10/5/2025,FIBEROPTIC LARYNGOSCOPY,Change of voice,Professor.Dr. Md.Abu Hanif,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0753,Labaid,Labaid,529,10069730.0,MRS. NURJAHAN AKTER,42.0,Female,10/5/2025,FIBEROPTIC LARYNGOSCOPY,Change of voice,Professor.Dr. Md.Abu Hanif,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0754,Labaid,Labaid,530,10069812.0,MR.ABDUL AZIZ,,Male,10/6/2025,FIBEROPTIC LARYNGOSCOPY,Change of voice,,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0755,Labaid,Labaid,531,10069838.0,MR.ZIYAUL HAQUE,43.0,Male,10/6/2025,FIBEROPTIC LARYNGOSCOPY,Procedure :,,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0756,Labaid,Labaid,532,10054801.0,MD. SURUK MIA,55.0,Male,10/7/2025,FIBEROPTIC LARYNGOSCOPY,Ca left tonsil post  rt,,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0757,Labaid,Labaid,535,10069857.0,MRS.ROWSHAN AKTER,41.0,Female,10/8/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0758,Labaid,Labaid,536,nan,,28.0,Female,10/8/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0759,Labaid,Labaid,537,10069980.0,ABDUL KADER,49.0,Male,10/8/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,RT VC Polyp.,0,Normal,0,Normal,1,Adequate .
+BGD_0760,Labaid,Labaid,538,10069998.0,MRS.RAZIA SULTANA,50.0,Female,10/9/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Catch in the throat left,Professor.Dr. Md.Abu Hanif,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0761,Labaid,Labaid,539,nan,,61.0,Male,10/11/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0762,Labaid,Labaid,540,10039356.0,MR.ABDUL NOOR,65.0,Male,10/11/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Ca RT pyriform  fossa,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0763,Labaid,Labaid,541,10070104.0,MRS.NURJAHAN BEGUM,65.0,Female,10/11/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,Both VC in cadeveric position,0,Normal,1,Not seen.,1,Inadequate .
+BGD_0764,Labaid,Labaid,547,10065878.0,MRS. BASONA BEGUM,36.0,Female,10/15/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Ca left breast with LN and hep mets,Prof. Qazi Mushtaq Hussain,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0765,Labaid,Labaid,548,10070361.0,MR.MD.NURUL ISLAM,77.0,Male,10/15/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,Lesion in both VC.,0,Normal,0,Normal,1,Inadequate .
+BGD_0766,Labaid,Labaid,551,10053713.0,MD.ABDUL AWAL,57.0,Male,10/18/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,Prof(Dr).Brig.Gen Md.Yousuf Ali,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Inadequate .
+BGD_0767,Labaid,Labaid,552,nan,MD. NAZMUL HASAN,,Male,10/18/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0768,Labaid,Labaid,555,nan,,65.0,Male,10/20/2025,,,Prof(Dr).Brig.Gen Md.Yousuf Ali,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0769,Labaid,Labaid,556,10056582.0,MR.MD.ZAKIR HOSSAIN,38.0,Male,10/20/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,Prof(Dr).Brig.Gen Md.Yousuf Ali,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0770,Labaid,Labaid,559,nan,,66.0,Male,10/21/2025,,,Prof(Dr).Brig.Gen Md.Yousuf Ali,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0771,Labaid,Labaid,560,10070669.0,MR. AMIR HOSSAIN,37.0,Male,10/22/2025,FOL- FIBREOPTIC LARYNGOSCOPY,BLOOD  FROM MOUTH,Professor.Dr. Md.Abu Hanif,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0772,Labaid,Labaid,561,10070668.0,MD. ELIAS,31.0,Male,10/22/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,Professor.Dr. Md.Abu Hanif,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0773,Labaid,Labaid,562,10070657.0,MISS. TAKBIR TAHRIMA,12.0,Female,10/22/2025,FOL- FIBREOPTIC LARYNGOSCOPY,blood from nose,Professor.Dr. Md.Abu Hanif,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0774,Labaid,Labaid,563,10053811.0,MR.S I M ENAMUL HAQUE,71.0,Male,10/22/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Carcinoma Vocal Cord,,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0775,Labaid,Labaid,564,10055108.0,MD.MOFIZU ISLAM,61.0,Male,10/23/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Ca Left Vocal Cord,,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0776,Labaid,Labaid,565,10070794.0,ABDUL HASHEM,61.0,Male,10/25/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Carcinoma Vocal  CordCarcinoma Vocal Cord,,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,Fungating Lesion in Ant commisure extend into Both  VC,0,Normal,0,Normal,1,Adequate .
+BGD_0777,Labaid,Labaid,566,10070791.0,MD.EMADUL HAQUE,47.0,Male,10/25/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Swelling in Left side of neck for 2 monthCarcinoma Vocal Co,,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0778,Labaid,Labaid,568,nan,MD.ABDUL KUDDUS MOLLHA,75.0,Male,10/25/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,Ulcero prolitive lesion in interir of larynx. RT Hemilarynx fixed,0,Normal,0,Normal,1,Inadequate .
+BGD_0779,Labaid,Labaid,569,nan,,13.0,Male,10/26/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0780,Labaid,Labaid,572,10071107.0,MOMOTA RANI PAL,59.0,Female,10/29/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0781,Labaid,Labaid,573,10071114.0,MR. MOHAMMED JAFAR ALI KHAN,70.0,Male,10/29/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0782,Labaid,Labaid,574,nan,MRS. SURMA,,Male,10/29/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0783,Labaid,Labaid,575,10071181.0,MST. MERIMA AKHTAR,57.0,Female,11/1/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,Professor.Dr. Md.Abu Hanif,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0784,Labaid,Labaid,577,10061655.0,MRS. SUNJIDA AKHTER,42.0,Female,11/1/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,Prof(Dr).Brig.Gen Md.Yousuf Ali,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0785,Labaid,Labaid,578,10055345.0,MR. JITEN CHANDRA SHIL,60.0,Male,11/2/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Follow up  (Ca Larynx Pyrifrom fossa),,Olympus Cv-1500,1,NAD.,0,Normal,1,NAD.,1,NAD .,1,NAD.,0,Normal,1,NAD.,1,NAD.,1,Adequate .
+BGD_0786,Labaid,Labaid,579,10063028.0,MD. FIROZ ALI,43.0,Male,11/3/2025,FOL- FIBREOPTIC LARYNGOSCOPY,follow up post op post ccrt for buccal mucosa,Prof(Dr).Brig.Gen Md.Yousuf Ali,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0787,Labaid,Labaid,580,10070263.0,ABDUR ROUF,68.0,Male,11/3/2025,FOL- FIBREOPTIC LARYNGOSCOPY,ca thyroid,Professor.Dr. Md.Abu Hanif,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0788,Labaid,Labaid,581,nan,HARIPADO MONDOL,80.0,Male,11/3/2025,FOL- FIBREOPTIC LARYNGOSCOPY,DYSPHAGIA,Professor.Dr. Md.Abu Hanif,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0789,Labaid,Labaid,582,nan,,65.0,Male,11/3/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0790,Labaid,Labaid,584,nan,,60.0,Male,11/4/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,1,NAD.,1,NAD.,1,Adequate .
+BGD_0791,Labaid,Labaid,585,10071443.0,SOKHINA BEGUM,60.0,Female,11/5/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,Prof. Qazi Mushtaq Hussain,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0792,Labaid,Labaid,587,10071645.0,MD. HAZI DELWAR,65.0,Male,11/9/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Procedure :,Professor.Dr. Md.Abu Hanif,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0793,Labaid,Labaid,588,10071646.0,MR. SUBHANKAR SAHA,66.0,Male,11/9/2025,FOL- FIBREOPTIC LARYNGOSCOPY,DYSPHAGIA,Professor.Dr. Md.Abu Hanif,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0794,Labaid,Labaid,589,nan,MD FORID MIAH,66.0,Male,11/9/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Ca larynx ( Glottic extension to supraglottic),Professor.Dr. Md.Abu Hanif,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0795,Labaid,Labaid,590,nan,RABEYA NASREEN,30.0,Female,11/9/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Change of voice for 5  months,Professor.Dr. Md.Abu Hanif,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0796,Labaid,Labaid,591,nan,PIARA BEGUM,65.0,Female,11/9/2025,FOL- FIBREOPTIC LARYNGOSCOPY,dysphagia,Professor.Dr. Md.Abu Hanif,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0797,Labaid,Labaid,593,10071668.0,MR. SUBHASH CHANDRA SIHINGHA,72.0,Male,11/9/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Change of voice,,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,"Left palsy, Right normal, No focal lesion was found.",1,Pooling of saliva in left PF.,0,Normal,1,Adequate .
+BGD_0798,Labaid,Labaid,594,nan,,54.0,Male,11/9/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0799,Labaid,Labaid,597,nan,,52.0,Male,11/11/2025,,,Prof(Dr).Brig.Gen Md.Yousuf Ali,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,1,NAD.,1,NAD.,1,Inadequate .
+BGD_0800,Labaid,Labaid,598,10071786.0,MD. NUR MOHAMMAD,62.0,Male,11/12/2025,FOL- FIBREOPTIC LARYNGOSCOPY,STRIDOR,Prof(Dr).Brig.Gen Md.Yousuf Ali,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0801,Labaid,Labaid,599,10071815.0,MD.NURUL ISLAM DULAL,71.0,Male,11/12/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Swelling in right side of the neck,,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0802,Labaid,Labaid,602,10071914.0,MISS UMME KULSUM,12.0,Female,11/15/2025,FOL- FIBREOPTIC LARYNGOSCOPY,cough in the throat,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0803,Labaid,Labaid,605,nan,,56.0,Male,11/18/2025,,,,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0804,Labaid,Labaid,607,10072151.0,MRS. MIRA DAS,73.0,Female,11/19/2025,FOL- FIBREOPTIC LARYNGOSCOPY,"Neck mass in left levell II,III and VA",,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0805,Labaid,Labaid,609,10055784.0,MR.SK.SHAHID HASAN,69.0,Male,11/22/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Ca Base of Tongue,,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0806,Labaid,Labaid,611,10066680.0,MR. FAKRUL ALAM,50.0,Male,11/24/2025,FOL- FIBREOPTIC LARYNGOSCOPY,"Ca Rt cheek (mid location), sq cell ca, G- 1, stage",Prof(Dr).Brig.Gen Md.Yousuf Ali,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0807,Labaid,Labaid,612,10072342.0,MD. JABED ALI,45.0,Male,11/24/2025,FOL- FIBREOPTIC LARYNGOSCOPY,dYSPHAGIA,Professor.Dr. Md.Abu Hanif,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0808,Labaid,Labaid,613,10031632.0,BISWAJIT PAUL,51.0,Male,11/24/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Follow up of Ca LT Vocal Cord,Prof(Dr).Brig.Gen Md.Yousuf Ali,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,1,RT VC Suspicion .Left VC movment restricted..,0,Normal,0,Normal,1,Adequate .
+BGD_0809,Labaid,Labaid,615,10072493.0,MRS.LILIZA KHATUN,55.0,Female,11/27/2025,FOL-FIBEROPTIC LARYNGOSCOPY,Throat pain-on year Cough-one month,Dr. AFM Kamal Uddin,Olympus Cv-190,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0810,Labaid,Labaid,616,10066383.0,MD. NURUL ISLAM SHEKH,64.0,Male,11/30/2025,FOL-FIBEROPTIC LARYNGOSCOPY,"post rt ct , post op total laryngectomy.",Prof(Dr).Brig.Gen Md.Yousuf Ali,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0811,Labaid,Labaid,617,nan,Alamin kazi ovi,28.0,Male,11/30/2025,FOL-FIBEROPTIC LARYNGOSCOPY,Procedure :,Professor.Dr. Md.Abu Hanif,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0812,Labaid,Labaid,619,10072629.0,MD FOYZUR RAHMAN,80.0,Male,12/1/2025,FOL- FIBREOPTIC LARYNGOSCOPY,CHANGE OF VOICE,Prof(Dr).Brig.Gen Md.Yousuf Ali,,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0813,Labaid,Labaid,620,nan,,80.0,Male,12/2/2025,,,Prof(Dr).Brig.Gen Md.Yousuf Ali,,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal,0,Normal
+BGD_0814,Labaid,Labaid,621,10033025.0,MR. RUP CHAN MIAH,71.0,Male,12/3/2025,FOL- FIBREOPTIC LARYNGOSCOPY,Ca left Pyriform fossa  post  RT. CT Follow up,Prof. Qazi Mushtaq Hussain,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0815,Labaid,Labaid,622,10072781.0,MRS. JAYNOB BANU,65.0,Male,12/3/2025,FOL- FIBREOPTIC LARYNGOSCOPY,total laryngectomy 13 years back,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
+BGD_0816,Labaid,Labaid,623,10072785.0,MD. REZAUL KARIM,65.0,Male,12/3/2025,FOL- FIBREOPTIC LARYNGOSCOPY,post op case  left vocal cord polyp.,,Olympus Cv-1500,0,Normal,0,Normal,0,Normal,1,Normal .,0,Normal,0,Normal,0,Normal,0,Normal,1,Adequate .
